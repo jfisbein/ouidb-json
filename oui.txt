@@ -243073,3 +243073,15 @@ EC920E     (base 16)		Silicon Laboratories
 				56 Broad St. Suite 14130
 				Boston  MA  02109
 				US
+
+18-79-7C   (hex)		Fujitsu Limited
+18797C     (base 16)		Fujitsu Limited
+				4-1-1 Kamikodanaka, Nakahara-ku
+				Kawasaki-shi  Kanagawa  211-8588
+				JP
+
+34-7A-06   (hex)		Intelbras
+347A06     (base 16)		Intelbras
+				BR 101, km 210, S/N°
+				São José  Santa Catarina  88104800
+				BR

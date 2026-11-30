@@ -170329,6 +170329,17 @@
     }
   },
   {
+    "prefix": "18797C",
+    "organization": {
+      "name": "Fujitsu Limited",
+      "address": {
+        "line1": "4-1-1 Kamikodanaka, Nakahara-ku",
+        "line2": "Kawasaki-shi Kanagawa 211-8588",
+        "countryCode": "JP"
+      }
+    }
+  },
+  {
     "prefix": "1879A2",
     "organization": {
       "name": "GMJ Electric Limited",
@@ -203330,6 +203341,17 @@
         "line1": "One Dell Way",
         "line2": "Round Rock TX 78682",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "347A06",
+    "organization": {
+      "name": "Intelbras",
+      "address": {
+        "line1": "BR 101, km 210, S/N°",
+        "line2": "São José Santa Catarina 88104800",
+        "countryCode": "BR"
       }
     }
   },
