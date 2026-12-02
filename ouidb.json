@@ -146256,6 +146256,17 @@
     }
   },
   {
+    "prefix": "04C220",
+    "organization": {
+      "name": "Chengdu Ashining Technology Ltd",
+      "address": {
+        "line1": "Room 208, 2nd Floor, Bulding 1, No. 898 Baicao Road, High-tech Zone, Chengdu",
+        "line2": "Chengdu Sichuan 610097",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "04C23E",
     "organization": {
       "name": "HTC Corporation",
@@ -190185,6 +190196,17 @@
         "line1": "8F., No. 94, Baozhong Rd.",
         "line2": "New Taipei City Taiwan 231",
         "countryCode": "TW"
+      }
+    }
+  },
+  {
+    "prefix": "28C50A",
+    "organization": {
+      "name": "U-blox AG",
+      "address": {
+        "line1": "Zuercherstrasse, 68",
+        "line2": "Thalwil Switzerland Ch-8800",
+        "countryCode": "CH"
       }
     }
   },
