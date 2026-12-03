@@ -172385,6 +172385,17 @@
     }
   },
   {
+    "prefix": "18E4F3",
+    "organization": {
+      "name": "Cisco Meraki",
+      "address": {
+        "line1": "500 Terry A. Francois Blvd",
+        "line2": "San Francisco 94158",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "18E671",
     "organization": {
       "name": "Apple",
@@ -227920,6 +227931,17 @@
     }
   },
   {
+    "prefix": "488412",
+    "organization": {
+      "name": "NEC Platforms Ltd",
+      "address": {
+        "line1": "14-1, Shiba 4-chome",
+        "line2": "Minato-ku Tokyo 108-8556",
+        "countryCode": "JP"
+      }
+    }
+  },
+  {
     "prefix": "48849D",
     "organization": {
       "name": "Texas Instruments",
@@ -245572,8 +245594,8 @@
     "organization": {
       "name": "Ricoh Company Ltd",
       "address": {
-        "line1": "1005, Shimo-ogino",
-        "line2": "Atsugi-city Kanagawa-Pref. 243-0298",
+        "line1": "Ricoh Technology Center 2-7-1 Izumi",
+        "line2": "Ebina-shi Kanagawa 243-0460",
         "countryCode": "JP"
       }
     }
@@ -249659,6 +249681,17 @@
         "line1": "789 N Grove Rd Suite 103",
         "line2": "Richardson TX 75081",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "5C2D4A",
+    "organization": {
+      "name": "Micro-star Intl Ltd",
+      "address": {
+        "line1": "No.69, Lide St",
+        "line2": "Zhonghe Dist., New Taipei City 235",
+        "countryCode": "TW"
       }
     }
   },
@@ -263450,6 +263483,17 @@
         "line1": "7f，guomai Building, Guomai Science And Technology Park, 116 Jiangbin East Avenue, Mawei District, Fuzhou City",
         "line2": "Fuzhou Fujian 350015",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "64FF06",
+    "organization": {
+      "name": "Cisco Meraki",
+      "address": {
+        "line1": "500 Terry A. Francois Blvd",
+        "line2": "San Francisco 94158",
+        "countryCode": "US"
       }
     }
   },
@@ -290471,6 +290515,17 @@
       "address": {
         "line1": "700 NE Multnomah St. Ste 1400",
         "line2": "Portland OR 97232",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "7C7A0B",
+    "organization": {
+      "name": "Synaptics Incorporated",
+      "address": {
+        "line1": "1109 Mckay Drive",
+        "line2": "San Jose CA 95131-1709",
         "countryCode": "US"
       }
     }
