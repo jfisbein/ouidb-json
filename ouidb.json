@@ -98694,10 +98694,10 @@
   {
     "prefix": "002360",
     "organization": {
-      "name": "Lookit Technology Ltd",
+      "name": "Shenzhen Zheren Technology Ltd",
       "address": {
-        "line1": "FL 8 Seashore Mansion",
-        "line2": "Shenzhen Guangdong 518100",
+        "line1": "Unit 820z3, Building A, International Chamber of Commerce Tower, No. 138 Fuhua 1st Road",
+        "line2": "Futian District Shenzhen Guangdong 518100",
         "countryCode": "CN"
       }
     }
@@ -156385,6 +156385,17 @@
     }
   },
   {
+    "prefix": "0C93FD",
+    "organization": {
+      "name": "Amazon Technologies Inc",
+      "address": {
+        "line1": "P.O Box 8102",
+        "line2": "Reno NV 89507",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "0C9505",
     "organization": {
       "name": "The Chamberlain Group Inc",
@@ -193143,6 +193154,17 @@
     }
   },
   {
+    "prefix": "2C539D",
+    "organization": {
+      "name": "Amazon Technologies Inc",
+      "address": {
+        "line1": "P.O Box 8102",
+        "line2": "Reno NV 89507",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "2C53D7",
     "organization": {
       "name": "Sonova AG",
@@ -207299,6 +207321,17 @@
     }
   },
   {
+    "prefix": "38300A",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "3830F9",
     "organization": {
       "name": "LG Electronics (mobile Communications)",
@@ -216226,6 +216259,17 @@
     }
   },
   {
+    "prefix": "401233",
+    "organization": {
+      "name": "Zhejiang Dahua TECHNOLOGYCO. Ltd",
+      "address": {
+        "line1": "1st Floor, Building 1, No. 1399, Binxing Road, Changhe Street, Binjiang District",
+        "line2": "Hangzhou City Zhejiang Province 311200",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "401277",
     "organization": {
       "name": "Microsoft Corporation",
@@ -219937,6 +219981,17 @@
       "address": {
         "line1": "1 Infinite Loop",
         "line2": "Cupertino CA 95014",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "40DAF5",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
         "countryCode": "US"
       }
     }
@@ -243037,6 +243092,17 @@
       "address": {
         "line1": "170 West Tasman Drive",
         "line2": "San Jose CA 95134",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "54A2C2",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
         "countryCode": "US"
       }
     }
@@ -299489,6 +299555,17 @@
     }
   },
   {
+    "prefix": "8454FD",
+    "organization": {
+      "name": "Accton Technology Corporation USA",
+      "address": {
+        "line1": "20 Mason",
+        "line2": "Irvine CA 92618",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "8455A5",
     "organization": {
       "name": "Samsung Electronics Ltd",
@@ -345285,6 +345362,17 @@
         "line1": "93Moo5T. Bangsamak Semthai, Wellgrow Industrial Estate",
         "line2": "Bangpakong Chachoengsao 24180",
         "countryCode": "TH"
+      }
+    }
+  },
+  {
+    "prefix": "A8DC0F",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
+        "countryCode": "US"
       }
     }
   },
