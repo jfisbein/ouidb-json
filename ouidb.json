@@ -125640,8 +125640,8 @@
     "organization": {
       "name": "ZAC",
       "address": {
-        "line1": "Stüvestraße 9",
-        "line2": "D-31141 Hildesheim",
+        "line1": "Stralsunder Str. 21",
+        "line2": "Hildesheim D-31141",
         "countryCode": "DE"
       }
     }
@@ -180110,6 +180110,17 @@
     }
   },
   {
+    "prefix": "208D04",
+    "organization": {
+      "name": "Unionman Technology Ltd",
+      "address": {
+        "line1": "No.5, Huitai Road, Huinan High-tech Park, Huiao Highway",
+        "line2": "Huizhou Guangdong 516025",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "20906F",
     "organization": {
       "name": "Shenzhen Tencent Computer System Ltd",
@@ -205628,6 +205639,17 @@
         "line1": "No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan",
         "line2": "Nanzi Dist. Kaohsiung 811643",
         "countryCode": "TW"
+      }
+    }
+  },
+  {
+    "prefix": "34E2FC",
+    "organization": {
+      "name": "Hegel Music System AS",
+      "address": {
+        "line1": "Børrestuveien 3",
+        "line2": "Oslo 0373",
+        "countryCode": "NO"
       }
     }
   },
@@ -243702,6 +243724,17 @@
     }
   },
   {
+    "prefix": "54C71E",
+    "organization": {
+      "name": "Xiaomi Communications Ltd",
+      "address": {
+        "line1": "#019, 9th Floor, Building 6, 33 Xi\u0027erqi Middle Road",
+        "line2": "Beijing Haidian District 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "54C80F",
     "organization": {
       "name": "Tp-link Technologies Ltd",
@@ -253524,6 +253557,17 @@
     }
   },
   {
+    "prefix": "5CF616",
+    "organization": {
+      "name": "Phyplus Technology (shanghai) Ltd",
+      "address": {
+        "line1": "3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai",
+        "line2": "Shanghai Shanghai 201204",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "5CF6DC",
     "organization": {
       "name": "Samsung Electronics Ltd",
@@ -261864,6 +261908,17 @@
     }
   },
   {
+    "prefix": "64AFED",
+    "organization": {
+      "name": "Stormagic Ltd",
+      "address": {
+        "line1": "The Quadrant, 2430/2440, Aztec West",
+        "line2": "Bristol Bs32 4aq",
+        "countryCode": "GB"
+      }
+    }
+  },
+  {
     "prefix": "64B0A6",
     "organization": {
       "name": "Apple",
@@ -268142,6 +268197,17 @@
         "line1": "Building 24(floors 1, 3, 4, 5)and 28(floors 1-4)central Science And Technology Park, Shennan Road, Nanshan",
         "line2": "Shenzhen Guangdong 518057",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "6C001E",
+    "organization": {
+      "name": "Accton Technology Corporation",
+      "address": {
+        "line1": "No.1, Creation Road 3, Hsinchu Science Park",
+        "line2": "Hsinchu 30077",
+        "countryCode": "TW"
       }
     }
   },
@@ -274634,6 +274700,17 @@
         "line1": "No. 75, Okulov Street, Building 8",
         "line2": "Perm 614068",
         "countryCode": "RU"
+      }
+    }
+  },
+  {
+    "prefix": "7059F3",
+    "organization": {
+      "name": "AM Telecom Ltd",
+      "address": {
+        "line1": "20, Gwacheon-daero 7ga-gil",
+        "line2": "Gwacheon-si Gyeonggi-do 13840",
+        "countryCode": "KR"
       }
     }
   },
@@ -295597,6 +295674,17 @@
     }
   },
   {
+    "prefix": "8077D0",
+    "organization": {
+      "name": "Shenzhen Youhua Technology Ltd",
+      "address": {
+        "line1": "Room 407 Shenzhen University-town Business Park, Lishan Road, Taoyuan Street, Nanshan District",
+        "line2": "Shenzhen Guangdong 518055",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "807871",
     "organization": {
       "name": "Askey Computer Corp",
@@ -295956,6 +296044,17 @@
         "line1": "Lot 8, Jalan Hi-tech 2/3",
         "line2": "Kulim Kedah 09000",
         "countryCode": "MY"
+      }
+    }
+  },
+  {
+    "prefix": "80878F",
+    "organization": {
+      "name": "Xiaomi Communications Ltd",
+      "address": {
+        "line1": "#019, 9th Floor, Building 6, 33 Xi\u0027erqi Middle Road",
+        "line2": "Beijing Haidian District 100085",
+        "countryCode": "CN"
       }
     }
   },
@@ -313499,6 +313598,17 @@
         "line1": "3232 S Vance St Ste 100",
         "line2": "Lakewood CO 80227",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "902F46",
+    "organization": {
+      "name": "Zyxel Communications Corporation",
+      "address": {
+        "line1": "No. 6 Innovation Road Ii, Science Park",
+        "line2": "Hsichu Taiwan 300",
+        "countryCode": "TW"
       }
     }
   },
@@ -337797,6 +337907,17 @@
     }
   },
   {
+    "prefix": "A439A2",
+    "organization": {
+      "name": "Iotronix Technologies Sdn. Bhd",
+      "address": {
+        "line1": "No. 85a, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV.",
+        "line2": "Bayan Lepas Penang 11900",
+        "countryCode": "MY"
+      }
+    }
+  },
+  {
     "prefix": "A439B3",
     "organization": {
       "name": "Beijing Xiaomi Mobile Software Ltd",
@@ -338814,6 +338935,17 @@
       "address": {
         "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
         "line2": "Dongguan 523808",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "A47258",
+    "organization": {
+      "name": "Quectel Wireless Solutions Ltd",
+      "address": {
+        "line1": "7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District",
+        "line2": "Shanghai 200233",
         "countryCode": "CN"
       }
     }
@@ -352390,6 +352522,17 @@
     }
   },
   {
+    "prefix": "B04C26",
+    "organization": {
+      "name": "Annapurna Labs",
+      "address": {
+        "line1": "Matam Scientific Industries Center, Building 8.2",
+        "line2": "Mail Box 15123 Haifa 3508409",
+        "countryCode": "IL"
+      }
+    }
+  },
+  {
     "prefix": "B04E26",
     "organization": {
       "name": "Tp-link Technologies Ltd",
@@ -354575,6 +354718,17 @@
         "line1": "#94-1, Imsoo-dong",
         "line2": "Gumi Gyeongbuk 730-350",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "B0C593",
+    "organization": {
+      "name": "Ieee Registration Authority",
+      "address": {
+        "line1": "445 Hoes Lane",
+        "line2": "Piscataway NJ 08554",
+        "countryCode": "US"
       }
     }
   },
@@ -375395,6 +375549,17 @@
       "address": {
         "line1": "Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District",
         "line2": "Shenzhen City Guangdong Province 518000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "C43CE7",
+    "organization": {
+      "name": "Shenzhen Feasycom Ltd",
+      "address": {
+        "line1": "Box 508, Building A, Phoenix Wisdom Valley, No. 50, Tiezi Road, Xixiang, Bao\u0027an, Shenzhen",
+        "line2": "Shenzhen 518102",
         "countryCode": "CN"
       }
     }
@@ -404135,6 +404300,17 @@
     }
   },
   {
+    "prefix": "DC3297",
+    "organization": {
+      "name": "Xiaomi Communications Ltd",
+      "address": {
+        "line1": "#019, 9th Floor, Building 6, 33 Xi\u0027erqi Middle Road",
+        "line2": "Beijing Haidian District 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "DC330D",
     "organization": {
       "name": "Qing DAO Haier Telecom Ltd",
@@ -406799,6 +406975,17 @@
         "line1": "35 Saho",
         "line2": "Kato 673-1447",
         "countryCode": "JP"
+      }
+    }
+  },
+  {
+    "prefix": "DCCD83",
+    "organization": {
+      "name": "CJ Intelligent Technology Ltd",
+      "address": {
+        "line1": "4f, No. 16, Zhongxin St., Shulin Dist.",
+        "line2": "New Taipei City 238035",
+        "countryCode": "TW"
       }
     }
   },
@@ -421124,6 +421311,17 @@
         "line1": "No. 8, Layer Rock Industrial Zone, Yulu Community, Yutang Street, Guangming District, Shenzhen",
         "line2": "Shenzhen Guangdong 518107",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "E8E65D",
+    "organization": {
+      "name": "Accton Technology Corporation",
+      "address": {
+        "line1": "No.1, Creation Road 3, Hsinchu Science Park",
+        "line2": "Hsinchu 30077",
+        "countryCode": "TW"
       }
     }
   },

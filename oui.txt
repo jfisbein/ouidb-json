@@ -49064,11 +49064,11 @@ AC8B32     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-18-E4-F3   (hex)		Cisco Meraki
-18E4F3     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
+B0-4C-26   (hex)		Annapurna labs
+B04C26     (base 16)		Annapurna labs
+				Matam Scientific Industries Center,   Building 8.2
+				Mail box 15123  Haifa  3508409
+				IL
 
 40-12-33   (hex)		ZHEJIANG DAHUA TECHNOLOGYCO.,LTD
 401233     (base 16)		ZHEJIANG DAHUA TECHNOLOGYCO.,LTD
@@ -49081,6 +49081,30 @@ AC8B32     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				20 Mason
 				Irvine  CA  92618
 				US
+
+64-AF-ED   (hex)		StorMagic Ltd
+64AFED     (base 16)		StorMagic Ltd
+				The Quadrant, 2430/2440, Aztec West
+				Bristol    BS32 4AQ
+				GB
+
+18-E4-F3   (hex)		Cisco Meraki
+18E4F3     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+90-2F-46   (hex)		Zyxel Communications Corporation
+902F46     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+54-C7-1E   (hex)		Xiaomi Communications Co Ltd
+54C71E     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -85136,12 +85160,6 @@ CC0080     (base 16)		BETTINI SRL
 				NORCROSS  GA  30093
 				US
 
-00-90-16   (hex)		ZAC
-009016     (base 16)		ZAC
-				Stüvestraße 9
-				D-31141 Hildesheim    
-				DE
-
 00-90-FF   (hex)		TELLUS TECHNOLOGY INC.
 0090FF     (base 16)		TELLUS TECHNOLOGY INC.
 				40990 ENCYCLOPEDIA CIR.
@@ -97235,11 +97253,11 @@ B0D4E6     (base 16)		TP-Link Systems Inc.
 				Boulder  CO  80301
 				US
 
-CC-DF-02   (hex)		Ruijie Networks Co.,LTD
-CCDF02     (base 16)		Ruijie Networks Co.,LTD
-				Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District
-				Fuzhou    35000
-				CN
+00-90-16   (hex)		ZAC
+009016     (base 16)		ZAC
+				Stralsunder Str. 21
+				Hildesheim     D-31141 
+				DE
 
 58-38-79   (hex)		RICOH COMPANY, LTD.
 583879     (base 16)		RICOH COMPANY, LTD.
@@ -97247,11 +97265,53 @@ CCDF02     (base 16)		Ruijie Networks Co.,LTD
 				Ebina-shi  Kanagawa  243-0460
 				JP
 
+CC-DF-02   (hex)		Ruijie Networks Co.,LTD
+CCDF02     (base 16)		Ruijie Networks Co.,LTD
+				Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District
+				Fuzhou    35000
+				CN
+
 2C-53-9D   (hex)		Amazon Technologies Inc.
 2C539D     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
 				Reno  NV  89507
 				US
+
+B0-C5-93   (hex)		IEEE Registration Authority
+B0C593     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+70-59-F3   (hex)		AM Telecom co., Ltd.
+7059F3     (base 16)		AM Telecom co., Ltd.
+				20, Gwacheon-daero 7ga-gil
+				 Gwacheon-si   Gyeonggi-do  13840
+				KR
+
+80-77-D0   (hex)		Shenzhen YOUHUA Technology Co., Ltd
+8077D0     (base 16)		Shenzhen YOUHUA Technology Co., Ltd
+				Room 407 Shenzhen University-town Business Park,Lishan Road,Taoyuan Street,Nanshan District
+				Shenzhen  Guangdong  518055
+				CN
+
+DC-32-97   (hex)		Xiaomi Communications Co Ltd
+DC3297     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+80-87-8F   (hex)		Xiaomi Communications Co Ltd
+80878F     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+DC-CD-83   (hex)		 CJ intelligent technology LTD.
+DCCD83     (base 16)		 CJ intelligent technology LTD.
+				4F, No. 16, Zhongxin St., Shulin Dist.
+				New Taipei City    238035
+				TW
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -145831,6 +145891,18 @@ A8DC0F     (base 16)		Mellanox Technologies, Inc.
 				P.O Box 8102 
 				Reno  NV  89507
 				US
+
+E8-E6-5D   (hex)		ACCTON TECHNOLOGY CORPORATION
+E8E65D     (base 16)		ACCTON TECHNOLOGY CORPORATION
+				No.1, Creation Road 3, Hsinchu Science Park,
+				Hsinchu    30077
+				TW
+
+C4-3C-E7   (hex)		Shenzhen Feasycom Co., Ltd
+C43CE7     (base 16)		Shenzhen Feasycom Co., Ltd
+				Box 508, Building A, Phoenix Wisdom Valley, No. 50, Tiezi Road, Xixiang, Bao'an, Shenzhen
+				Shenzhen    518102
+				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -194867,6 +194939,24 @@ A47AEB     (base 16)		Huawei Device Co., Ltd.
 				San Francisco    94158
 				US
 
+A4-72-58   (hex)		Quectel Wireless Solutions Co.,Ltd.
+A47258     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
+5C-F6-16   (hex)		Phyplus Technology (Shanghai) Co., Ltd
+5CF616     (base 16)		Phyplus Technology (Shanghai) Co., Ltd
+				3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai
+				Shanghai  Shanghai  201204
+				CN
+
+34-E2-FC   (hex)		Hegel Music System AS
+34E2FC     (base 16)		Hegel Music System AS
+				Børrestuveien 3
+				Oslo    0373
+				NO
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -243391,3 +243481,21 @@ EC877C     (base 16)		Huawei Device Co., Ltd.
 				Unit 820Z3, Building A, International Chamber of Commerce Tower, No. 138 Fuhua 1st Road,
 				Futian District Shenzhen  Guangdong  518100
 				CN
+
+6C-00-1E   (hex)		ACCTON TECHNOLOGY CORPORATION
+6C001E     (base 16)		ACCTON TECHNOLOGY CORPORATION
+				No.1, Creation Road 3, Hsinchu Science Park,
+				Hsinchu    30077
+				TW
+
+20-8D-04   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
+208D04     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
+				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
+				Huizhou  Guangdong  516025
+				CN
+
+A4-39-A2   (hex)		IoTronix Technologies Sdn. Bhd.
+A439A2     (base 16)		IoTronix Technologies Sdn. Bhd.
+				No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV.
+				Bayan Lepas  Penang  11900
+				MY
