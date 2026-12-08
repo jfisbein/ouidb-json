@@ -8951,12 +8951,6 @@ D44F68     (base 16)		Eidetic Communications Inc
 				Calgary  Alberta  T2L2K7
 				CA
 
-34-0F-66   (hex)		Web Sensing LLC
-340F66     (base 16)		Web Sensing LLC
-				P.O. Box 692
-				Hanover  NH  03755
-				US
-
 00-22-72   (hex)		American Micro-Fuel Device Corp.
 002272     (base 16)		American Micro-Fuel Device Corp.
 				2181 Buchanan Loop
@@ -49082,11 +49076,17 @@ AC0EAB     (base 16)		Espressif Inc.
 				San Francisco    94158
 				US
 
-64-AF-ED   (hex)		StorMagic Ltd
-64AFED     (base 16)		StorMagic Ltd
-				The Quadrant, 2430/2440, Aztec West
-				Bristol    BS32 4AQ
-				GB
+24-4B-56   (hex)		BroadLink (Hangzhou) Technology Co., Ltd.
+244B56     (base 16)		BroadLink (Hangzhou) Technology Co., Ltd.
+				Building C, 57 Jiang'er Road, Binjiang District, Hangzhou
+				Hangzhou  ZheJiang  310051
+				CN
+
+34-0F-66   (hex)		TigerByte Cyber Inc. 
+340F66     (base 16)		TigerByte Cyber Inc. 
+				P.O. Box 692
+				Hanover  NH  03755
+				US
 
 B0-4C-26   (hex)		Annapurna labs
 B04C26     (base 16)		Annapurna labs
@@ -49105,6 +49105,24 @@ B04C26     (base 16)		Annapurna labs
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
 				Beijing  Haidian District  100085
 				CN
+
+A8-03-CC   (hex)		Samsung Electronics Co.,Ltd
+A803CC     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+98-C4-00   (hex)		Cisco Systems, Inc
+98C400     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
+				US
+
+64-AF-ED   (hex)		StorMagic Ltd
+64AFED     (base 16)		StorMagic Ltd
+				The Quadrant, 2430/2440, Aztec West
+				Bristol    BS32 4AQ
+				GB
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -97311,6 +97329,24 @@ DCCD83     (base 16)		 CJ intelligent technology LTD.
 2C539D     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
 				Reno  NV  89507
+				US
+
+F8-42-4A   (hex)		Espressif Systems (Singapore) Pte. Ltd
+F8424A     (base 16)		Espressif Systems (Singapore) Pte. Ltd
+				1 FUSIONOPOLIS VIEW#07-02ECLIPSE
+				Singapore    138577
+				SG
+
+08-53-B1   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+0853B1     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District
+				Hangzhou  Zhejiang  310051
+				CN
+
+90-97-2E   (hex)		Cisco Systems, Inc
+90972E     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -145902,6 +145938,18 @@ C4-3C-E7   (hex)		Shenzhen Feasycom Co., Ltd
 C43CE7     (base 16)		Shenzhen Feasycom Co., Ltd
 				Box 508, Building A, Phoenix Wisdom Valley, No. 50, Tiezi Road, Xixiang, Bao'an, Shenzhen
 				Shenzhen    518102
+				CN
+
+0C-F3-70   (hex)		ITEL MOBILE LIMITED
+0CF370     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
+
+58-02-E6   (hex)		Nanjing RISC-V Institute Co., Ltd.
+5802E6     (base 16)		Nanjing RISC-V Institute Co., Ltd.
+				Room 303, Building C, 18 Ningshuang Road
+				Nanjing  Jiangsu  210000
 				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -194927,18 +194975,6 @@ E4DB52     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-48-84-12   (hex)		NEC Platforms, Ltd.
-488412     (base 16)		NEC Platforms, Ltd.
-				14-1, Shiba 4-chome
-				Minato-ku  Tokyo  108-8556
-				JP
-
-64-FF-06   (hex)		Cisco Meraki
-64FF06     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
-
 A4-72-58   (hex)		Quectel Wireless Solutions Co.,Ltd.
 A47258     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -194956,6 +194992,42 @@ A47258     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				Børrestuveien 3
 				Oslo    0373
 				NO
+
+E8-68-EC   (hex)		CHINA DRAGON TECHNOLOGY LIMITED
+E868EC     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
+				B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City
+				ShenZhen    518100
+				CN
+
+EC-1B-F1   (hex)		Sagemcom Broadband SAS
+EC1BF1     (base 16)		Sagemcom Broadband SAS
+				4 Allée des Messageries
+				Bois-Colombes  haut de seine  92270 
+				FR
+
+8C-D6-89   (hex)		Sagemcom Broadband SAS
+8CD689     (base 16)		Sagemcom Broadband SAS
+				4 Allée des Messageries
+				Bois-Colombes  haut de seine  92270 
+				FR
+
+48-84-12   (hex)		NEC Platforms, Ltd.
+488412     (base 16)		NEC Platforms, Ltd.
+				14-1, Shiba 4-chome
+				Minato-ku  Tokyo  108-8556
+				JP
+
+64-FF-06   (hex)		Cisco Meraki
+64FF06     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+E0-38-B0   (hex)		Cisco Systems, Inc
+E038B0     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -243464,30 +243536,6 @@ E09C05     (base 16)		Arista Networks
 				Santa Clara  CA  95054
 				US
 
-7C-7A-0B   (hex)		Synaptics Incorporated.
-7C7A0B     (base 16)		Synaptics Incorporated.
-				1109 McKay Drive
-				San Jose  CA  95131-1709
-				US
-
-00-23-60   (hex)		SHENZHEN ZHEREN TECHNOLOGY CO., LTD.
-002360     (base 16)		SHENZHEN ZHEREN TECHNOLOGY CO., LTD.
-				Unit 820Z3, Building A, International Chamber of Commerce Tower, No. 138 Fuhua 1st Road,
-				Futian District Shenzhen  Guangdong  518100
-				CN
-
-54-A2-C2   (hex)		Mellanox Technologies, Inc.
-54A2C2     (base 16)		Mellanox Technologies, Inc.
-				350 Oakmead Parkway, Suite 100  
-				Sunnyvale  CA  94085
-				US
-
-6C-00-1E   (hex)		ACCTON TECHNOLOGY CORPORATION
-6C001E     (base 16)		ACCTON TECHNOLOGY CORPORATION
-				No.1, Creation Road 3, Hsinchu Science Park,
-				Hsinchu    30077
-				TW
-
 20-8D-04   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
 208D04     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
 				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
@@ -243499,3 +243547,63 @@ A439A2     (base 16)		IoTronix Technologies Sdn. Bhd.
 				No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV.
 				Bayan Lepas  Penang  11900
 				MY
+
+E0-C7-1B   (hex)		Iton Technology Corp.
+E0C71B     (base 16)		Iton Technology Corp.
+				Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road,Longgang District
+				Shenzhen  Guangdong   518116
+				CN
+
+54-A2-C2   (hex)		Mellanox Technologies, Inc.
+54A2C2     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
+				US
+
+00-23-60   (hex)		SHENZHEN ZHEREN TECHNOLOGY CO., LTD.
+002360     (base 16)		SHENZHEN ZHEREN TECHNOLOGY CO., LTD.
+				Unit 820Z3, Building A, International Chamber of Commerce Tower, No. 138 Fuhua 1st Road,
+				Futian District Shenzhen  Guangdong  518100
+				CN
+
+7C-7A-0B   (hex)		Synaptics Incorporated.
+7C7A0B     (base 16)		Synaptics Incorporated.
+				1109 McKay Drive
+				San Jose  CA  95131-1709
+				US
+
+6C-00-1E   (hex)		ACCTON TECHNOLOGY CORPORATION
+6C001E     (base 16)		ACCTON TECHNOLOGY CORPORATION
+				No.1, Creation Road 3, Hsinchu Science Park,
+				Hsinchu    30077
+				TW
+
+84-C9-76   (hex)		Shanghai Qinyun Electronic Technology Co., Ltd.
+84C976     (base 16)		Shanghai Qinyun Electronic Technology Co., Ltd.
+				No. 699 Lvke Road, Beicai Town, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+4C-5A-40   (hex)		CIG SHANGHAI CO LTD
+4C5A40     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+FC-DC-55   (hex)		Espressif Systems (Singapore) Pte. Ltd
+FCDC55     (base 16)		Espressif Systems (Singapore) Pte. Ltd
+				1 FUSIONOPOLIS VIEW#07-02ECLIPSE
+				Singapore    138577
+				SG
+
+F0-52-4D   (hex)		Samsung Electronics Co.,Ltd
+F0524D     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+08-A7-E9   (hex)		Cisco Systems, Inc
+08A7E9     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
+				US

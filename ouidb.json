@@ -150736,6 +150736,17 @@
     }
   },
   {
+    "prefix": "0853B1",
+    "organization": {
+      "name": "Hangzhou Ezviz Software Ltd",
+      "address": {
+        "line1": "17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District",
+        "line2": "Hangzhou Zhejiang 310051",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "085411",
     "organization": {
       "name": "Hangzhou Hikvision Digital Technology Ltd",
@@ -152182,6 +152193,17 @@
       "address": {
         "line1": "5030 Sugarloaf Parkway Bldg 6",
         "line2": "Lawrenceville GA 30044",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "08A7E9",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
         "countryCode": "US"
       }
     }
@@ -158218,6 +158240,17 @@
         "line1": "Woolim Lions Valley 2nd B-1305",
         "line2": "Seongnam-si Gyounggi-do 462-120",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "0CF370",
+    "organization": {
+      "name": "Itel Mobile Limited",
+      "address": {
+        "line1": "RM B3 \u0026 B4 Block B, KO Fai Industrial Building NO.7 KO Fai Road, Yau Tong, Kln, H.K",
+        "line2": "Hong Kong Kowloon 999077",
+        "countryCode": "HK"
       }
     }
   },
@@ -183401,6 +183434,17 @@
     }
   },
   {
+    "prefix": "244B56",
+    "organization": {
+      "name": "Broadlink (hangzhou) Technology Ltd",
+      "address": {
+        "line1": "Building C, 57 Jiang\u0027er Road, Binjiang District, Hangzhou",
+        "line2": "Hangzhou Zhejiang 310051",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "244B81",
     "organization": {
       "name": "Samsung Electronics Ltd",
@@ -201301,7 +201345,7 @@
   {
     "prefix": "340F66",
     "organization": {
-      "name": "Web Sensing LLC",
+      "name": "Tigerbyte Cyber Inc",
       "address": {
         "line1": "P.O. Box 692",
         "line2": "Hanover NH 03755",
@@ -231839,6 +231883,17 @@
     }
   },
   {
+    "prefix": "4C5A40",
+    "organization": {
+      "name": "CIG Shanghai Ltd",
+      "address": {
+        "line1": "5th Floor, Building 8 No 2388 Chenhang Road",
+        "line2": "Shanghai 201114",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "4C5BB3",
     "organization": {
       "name": "Silicon Laboratories",
@@ -244798,6 +244853,17 @@
         "line1": "8F., No. 94, Baozhong Rd.",
         "line2": "New Taipei City Taiwan 231",
         "countryCode": "TW"
+      }
+    }
+  },
+  {
+    "prefix": "5802E6",
+    "organization": {
+      "name": "Nanjing Risc-v Institute Ltd",
+      "address": {
+        "line1": "Room 303, Building C, 18 Ningshuang Road",
+        "line2": "Nanjing Jiangsu 210000",
+        "countryCode": "CN"
       }
     }
   },
@@ -301875,6 +301941,17 @@
     }
   },
   {
+    "prefix": "84C976",
+    "organization": {
+      "name": "Shanghai Qinyun Electronic Technology Ltd",
+      "address": {
+        "line1": "No. 699 Lvke Road, Beicai Town, Pudong New Area",
+        "line2": "Shanghai Shanghai 201203",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "84C9B2",
     "organization": {
       "name": "D-link International",
@@ -311842,6 +311919,17 @@
     }
   },
   {
+    "prefix": "8CD689",
+    "organization": {
+      "name": "Sagemcom Broadband SAS",
+      "address": {
+        "line1": "4 Allée Des Messageries",
+        "line2": "Bois-colombes Haut de Seine 92270",
+        "countryCode": "FR"
+      }
+    }
+  },
+  {
     "prefix": "8CD9D6",
     "organization": {
       "name": "Xiaomi Communications Ltd",
@@ -315655,6 +315743,17 @@
         "line1": "Akamondori Bld., 30-20, Ohsu 3-chome, Naka-ku",
         "line2": "Nagoya Aichi Pref. 460-8315",
         "countryCode": "JP"
+      }
+    }
+  },
+  {
+    "prefix": "90972E",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
       }
     }
   },
@@ -326110,6 +326209,17 @@
         "line1": "No.26 Fengwan Road, Cicheng Town, Jiangbei District, Ningbo, China",
         "line2": "Ningbo 315029",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "98C400",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
       }
     }
   },
@@ -341821,6 +341931,17 @@
         "line1": "Vistra Corporate Services Centre, Wickhams Cay II",
         "line2": "Road Town Tortola Vg1110",
         "countryCode": "VG"
+      }
+    }
+  },
+  {
+    "prefix": "A803CC",
+    "organization": {
+      "name": "Samsung Electronics Ltd",
+      "address": {
+        "line1": "129, Samsung-ro, Youngtongl-gu",
+        "line2": "Suwon Gyeonggi-do 16677",
+        "countryCode": "KR"
       }
     }
   },
@@ -409091,6 +409212,17 @@
     }
   },
   {
+    "prefix": "E038B0",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "E039D7",
     "organization": {
       "name": "Plexxi Inc",
@@ -411540,6 +411672,17 @@
         "line1": "Box 22079",
         "line2": "Helsingborg Skane 25022",
         "countryCode": "SE"
+      }
+    }
+  },
+  {
+    "prefix": "E0C71B",
+    "organization": {
+      "name": "Iton Technology Corp",
+      "address": {
+        "line1": "Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road, Longgang District",
+        "line2": "Shenzhen Guangdong 518116",
+        "countryCode": "CN"
       }
     }
   },
@@ -418950,6 +419093,17 @@
     }
   },
   {
+    "prefix": "E868EC",
+    "organization": {
+      "name": "China Dragon Technology Limited",
+      "address": {
+        "line1": "B4 Building, No.3 First Industrial Zone, Nanpu Road, Lao Community, Xinqian Street, Baoan District, Shenzhen, City",
+        "line2": "Shenzhen 518100",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "E86A64",
     "organization": {
       "name": "Lcfc(hefei) Electronics Technology Ltd",
@@ -422433,6 +422587,17 @@
         "line1": "2121 S El Camino Realfloor 9",
         "line2": "San Mateo CA 94403",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "EC1BF1",
+    "organization": {
+      "name": "Sagemcom Broadband SAS",
+      "address": {
+        "line1": "4 Allée Des Messageries",
+        "line2": "Bois-colombes Haut de Seine 92270",
+        "countryCode": "FR"
       }
     }
   },
@@ -427954,6 +428119,17 @@
         "line1": "199 Fremont Street, 14th Fl",
         "line2": "San Francisco CA 94105",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "F0524D",
+    "organization": {
+      "name": "Samsung Electronics Ltd",
+      "address": {
+        "line1": "129, Samsung-ro, Youngtongl-gu",
+        "line2": "Suwon Gyeonggi-do 16677",
+        "countryCode": "KR"
       }
     }
   },
@@ -437167,6 +437343,17 @@
     }
   },
   {
+    "prefix": "F8424A",
+    "organization": {
+      "name": "Espressif Systems (singapore) Pte. Ltd",
+      "address": {
+        "line1": "1 Fusionopolis View#07-02eclipse",
+        "line2": "Singapore 138577",
+        "countryCode": "SG"
+      }
+    }
+  },
+  {
     "prefix": "F84288",
     "organization": {
       "name": "Apple",
@@ -445050,6 +445237,17 @@
         "line1": "901, S\u0026ctbuilding, No.9 Zhongguancun South Avenue",
         "line2": "Beijing Beijing 100081",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "FCDC55",
+    "organization": {
+      "name": "Espressif Systems (singapore) Pte. Ltd",
+      "address": {
+        "line1": "1 Fusionopolis View#07-02eclipse",
+        "line2": "Singapore 138577",
+        "countryCode": "SG"
       }
     }
   },
