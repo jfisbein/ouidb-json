@@ -49088,18 +49088,6 @@ B04C26     (base 16)		Annapurna labs
 				San Francisco    94158
 				US
 
-90-2F-46   (hex)		Zyxel Communications Corporation
-902F46     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
-
-54-C7-1E   (hex)		Xiaomi Communications Co Ltd
-54C71E     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
-
 24-4B-56   (hex)		BroadLink (Hangzhou) Technology Co., Ltd.
 244B56     (base 16)		BroadLink (Hangzhou) Technology Co., Ltd.
 				Building C, 57 Jiang'er Road, Binjiang District, Hangzhou
@@ -49118,11 +49106,23 @@ A803CC     (base 16)		Samsung Electronics Co.,Ltd
 				Suwon  Gyeonggi-Do  16677
 				KR
 
-98-C4-00   (hex)		Cisco Systems, Inc
-98C400     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose   CA  94568
-				US
+90-2F-46   (hex)		Zyxel Communications Corporation
+902F46     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+54-C7-1E   (hex)		Xiaomi Communications Co Ltd
+54C71E     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+D4-33-C4   (hex)		Earda Technologies co Ltd
+D433C4     (base 16)		Earda Technologies co Ltd
+				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
+				Guangzhou  Guangdong  511455
+				CN
 
 44-58-E4   (hex)		Motorola Mobility LLC, a Lenovo Company
 4458E4     (base 16)		Motorola Mobility LLC, a Lenovo Company
@@ -49130,11 +49130,11 @@ A803CC     (base 16)		Samsung Electronics Co.,Ltd
 				Chicago  IL  60654
 				US
 
-D4-33-C4   (hex)		Earda Technologies co Ltd
-D433C4     (base 16)		Earda Technologies co Ltd
-				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
-				Guangzhou  Guangdong  511455
-				CN
+98-C4-00   (hex)		Cisco Systems, Inc
+98C400     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
+				US
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -145982,6 +145982,12 @@ E8E65D     (base 16)		ACCTON TECHNOLOGY CORPORATION
 				Mountain View    94043
 				US
 
+50-A3-D5   (hex)		Microchip Technology Inc.
+50A3D5     (base 16)		Microchip Technology Inc.
+				2355 W. Chandler Blvd.
+				Chandler  AZ  85224
+				US
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -195077,6 +195083,12 @@ A8D88D     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Hong Kong  Hong Kong  999077
 				HK
 
+28-47-47   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+284747     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
+				HO CHI MINH CITY  HO CHI MINH  820000
+				VN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -243602,30 +243614,6 @@ EC877C     (base 16)		Huawei Device Co., Ltd.
 				Futian District Shenzhen  Guangdong  518100
 				CN
 
-6C-00-1E   (hex)		ACCTON TECHNOLOGY CORPORATION
-6C001E     (base 16)		ACCTON TECHNOLOGY CORPORATION
-				No.1, Creation Road 3, Hsinchu Science Park,
-				Hsinchu    30077
-				TW
-
-20-8D-04   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
-208D04     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
-				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
-				Huizhou  Guangdong  516025
-				CN
-
-A4-39-A2   (hex)		IoTronix Technologies Sdn. Bhd.
-A439A2     (base 16)		IoTronix Technologies Sdn. Bhd.
-				No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV.
-				Bayan Lepas  Penang  11900
-				MY
-
-E0-C7-1B   (hex)		Iton Technology Corp.
-E0C71B     (base 16)		Iton Technology Corp.
-				Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road,Longgang District
-				Shenzhen  Guangdong   518116
-				CN
-
 84-C9-76   (hex)		Shanghai Qinyun Electronic Technology Co., Ltd.
 84C976     (base 16)		Shanghai Qinyun Electronic Technology Co., Ltd.
 				No. 699 Lvke Road, Beicai Town, Pudong New Area
@@ -243650,11 +243638,29 @@ F0524D     (base 16)		Samsung Electronics Co.,Ltd
 				Suwon  Gyeonggi-Do  16677
 				KR
 
-08-A7-E9   (hex)		Cisco Systems, Inc
-08A7E9     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose   CA  94568
-				US
+20-8D-04   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
+208D04     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
+				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
+				Huizhou  Guangdong  516025
+				CN
+
+A4-39-A2   (hex)		IoTronix Technologies Sdn. Bhd.
+A439A2     (base 16)		IoTronix Technologies Sdn. Bhd.
+				No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV.
+				Bayan Lepas  Penang  11900
+				MY
+
+90-A2-5D   (hex)		Shenzhen Hailingwei Electronics Co.,Ltd
+90A25D     (base 16)		Shenzhen Hailingwei Electronics Co.,Ltd
+				Building 9, Longwangmiao Industrial Zone,Baishixia Community,Fuyong Sub-district,Bao'an District,Shenzhen City
+				Shenzhen  Guangdong  518100
+				CN
+
+E0-C7-1B   (hex)		Iton Technology Corp.
+E0C71B     (base 16)		Iton Technology Corp.
+				Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road,Longgang District
+				Shenzhen  Guangdong   518116
+				CN
 
 24-D9-76   (hex)		Routerboard.com
 24D976     (base 16)		Routerboard.com
@@ -243667,3 +243673,21 @@ F0524D     (base 16)		Samsung Electronics Co.,Ltd
 				1600 Amphitheatre Parkway
 				Mountain View    94043
 				US
+
+6C-00-1E   (hex)		ACCTON TECHNOLOGY CORPORATION
+6C001E     (base 16)		ACCTON TECHNOLOGY CORPORATION
+				No.1, Creation Road 3, Hsinchu Science Park,
+				Hsinchu    30077
+				TW
+
+08-A7-E9   (hex)		Cisco Systems, Inc
+08A7E9     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
+				US
+
+04-4B-C5   (hex)		Welink Robotics Technology (Shenzhen) Co., Ltd.
+044BC5     (base 16)		Welink Robotics Technology (Shenzhen) Co., Ltd.
+				Room 1507, Bay Area Industrial Investment Building, No. 2100, Haixiu Road, Haibin Community, Xin'an Subdistrict,
+				Bao'an District  Shenzhen City  518000
+				CN

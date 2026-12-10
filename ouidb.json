@@ -144050,6 +144050,17 @@
     }
   },
   {
+    "prefix": "044BC5",
+    "organization": {
+      "name": "Welink Robotics Technology (shenzhen) Ltd",
+      "address": {
+        "line1": "Room 1507, Bay Area Industrial Investment Building, No. 2100, Haixiu Road, Haibin Community, Xin\u0027an Subdistrict",
+        "line2": "Bao\u0027an District Shenzhen City 518000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "044BED",
     "organization": {
       "name": "Apple",
@@ -188151,6 +188162,17 @@
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "284747",
+    "organization": {
+      "name": "GSD Viet NAM Technology Company Limited",
+      "address": {
+        "line1": "Part OF Factory 2, Lot C2.10, D1 Street, Dong AN 2 Industrial Park, Binhduong Ward",
+        "line2": "HO Chi Minh City HO Chi Minh 820000",
+        "countryCode": "VN"
       }
     }
   },
@@ -238507,6 +238529,17 @@
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "50A3D5",
+    "organization": {
+      "name": "Microchip Technology Inc",
+      "address": {
+        "line1": "2355 W. Chandler Blvd.",
+        "line2": "Chandler AZ 85224",
+        "countryCode": "US"
       }
     }
   },
@@ -316073,6 +316106,17 @@
         "line1": "1 Infinite Loop",
         "line2": "Cupertino CA 95014",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "90A25D",
+    "organization": {
+      "name": "Shenzhen Hailingwei Electronics Ltd",
+      "address": {
+        "line1": "Building 9, Longwangmiao Industrial Zone, Baishixia Community, Fuyong Sub-district, Bao\u0027an District, Shenzhen City",
+        "line2": "Shenzhen Guangdong 518100",
+        "countryCode": "CN"
       }
     }
   },
