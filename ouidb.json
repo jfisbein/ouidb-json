@@ -169079,6 +169079,17 @@
     }
   },
   {
+    "prefix": "183690",
+    "organization": {
+      "name": "Shanghai Panelmate Electronics Ltd",
+      "address": {
+        "line1": "Building 18th, No.177 Fulian 2nd Road, Baoshan District, Shanghai, 201906",
+        "line2": "Shanghai Shanghai 201906",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "1836FC",
     "organization": {
       "name": "Elecsys International Corporation",
@@ -215742,6 +215753,17 @@
     }
   },
   {
+    "prefix": "3CEF59",
+    "organization": {
+      "name": "Beijing Xiaomi Mobile Software Ltd",
+      "address": {
+        "line1": "The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District",
+        "line2": "Beijing Beijing 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "3CEF8C",
     "organization": {
       "name": "Zhejiang Dahua Technology Ltd",
@@ -262212,6 +262234,17 @@
     }
   },
   {
+    "prefix": "64B640",
+    "organization": {
+      "name": "Bouffalo Lab (nanjing) Ltd",
+      "address": {
+        "line1": "5f, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China",
+        "line2": "Nanjing Jiangsu 211800",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "64B64A",
     "organization": {
       "name": "Vivotech Inc",
@@ -262296,6 +262329,17 @@
         "line1": "Block A, Lianfeng Creative Park, #2 Jisheng Rd., Nansha District",
         "line2": "Guangzhou Guangdong 511455",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "64BB8F",
+    "organization": {
+      "name": "Nuu Inc",
+      "address": {
+        "line1": "8101 Ridgepoint Dr., Suite 107",
+        "line2": "Irving TX 75063",
+        "countryCode": "US"
       }
     }
   },
@@ -269847,6 +269891,17 @@
         "line1": "6/F, New Century Hotel Office Tower",
         "line2": "Bei Jing 100044",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "6C4A68",
+    "organization": {
+      "name": "SKY UK Limited",
+      "address": {
+        "line1": "Grant Way",
+        "line2": "Isleworth Middlesex Tw7 5qd",
+        "countryCode": "GB"
       }
     }
   },
@@ -308465,6 +308520,17 @@
       "address": {
         "line1": "No.8, Sec.2, Guangfu Rd.",
         "line2": "Hsinchu City Hsinchu 30071",
+        "countryCode": "TW"
+      }
+    }
+  },
+  {
+    "prefix": "8C1A47",
+    "organization": {
+      "name": "Liteon Technology Corporation",
+      "address": {
+        "line1": "4f, 90, Chien 1 Road",
+        "line2": "New Taipei City Taiwan 23585",
         "countryCode": "TW"
       }
     }
@@ -348621,6 +348687,17 @@
     }
   },
   {
+    "prefix": "AC6F73",
+    "organization": {
+      "name": "Beijing Xiaomi Mobile Software Ltd",
+      "address": {
+        "line1": "The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District",
+        "line2": "Beijing Beijing 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "AC6FBB",
     "organization": {
       "name": "Tatung Technology Inc",
@@ -355880,6 +355957,17 @@
         "line1": "129, Samsung-ro, Youngtongl-gu",
         "line2": "Suwon Gyeonggi-do 16677",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "B0F3D3",
+    "organization": {
+      "name": "Sichuan Tianyi Comheart Telecom Ltd",
+      "address": {
+        "line1": "No.198, First Section, Snow Mountain Avenue, Jinyuan Town, Dayi County",
+        "line2": "Chengdu Sichuan 611330",
+        "countryCode": "CN"
       }
     }
   },
@@ -401869,6 +401957,17 @@
     }
   },
   {
+    "prefix": "D89E81",
+    "organization": {
+      "name": "SKY UK Limited",
+      "address": {
+        "line1": "Grant Way",
+        "line2": "Isleworth Middlesex Tw7 5qd",
+        "countryCode": "GB"
+      }
+    }
+  },
+  {
     "prefix": "D89ED4",
     "organization": {
       "name": "Fiberhome Telecommunication Technologies Ltd",
@@ -418286,6 +418385,17 @@
         "line1": "565 Clyde Avenue, Suite 620",
         "line2": "Mountain View CA 94043",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "E82FC6",
+    "organization": {
+      "name": "Sichuan Tianyi Comheart Telecom Ltd",
+      "address": {
+        "line1": "No.198, First Section, Snow Mountain Avenue, Jinyuan Town, Dayi County",
+        "line2": "Chengdu Sichuan 611330",
+        "countryCode": "CN"
       }
     }
   },
