@@ -279936,6 +279936,17 @@
     }
   },
   {
+    "prefix": "745F12",
+    "organization": {
+      "name": "Wuxi Funide Digital Ltd",
+      "address": {
+        "line1": "No.55 Youshen Road, Yunlin Street, Xishan District",
+        "line2": "Wuxi Jiangsu 214101",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "745F90",
     "organization": {
       "name": "LAM Technologies",
@@ -444467,6 +444478,17 @@
         "line1": "Jl. Taman Cibeunying No. 2",
         "line2": "Bandung Jawa Barat 40114",
         "countryCode": "ID"
+      }
+    }
+  },
+  {
+    "prefix": "FCA23A",
+    "organization": {
+      "name": "Unionman Technology Ltd",
+      "address": {
+        "line1": "No.5, Huitai Road, Huinan High-tech Park, Huiao Highway",
+        "line2": "Huizhou Guangdong 516025",
+        "countryCode": "CN"
       }
     }
   },
