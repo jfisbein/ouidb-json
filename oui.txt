@@ -49154,6 +49154,18 @@ B0F3D3     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				Chengdu  Sichuan  611330
 				CN
 
+C0-76-B3   (hex)		TP-Link Systems Inc.
+C076B3     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+8C-CB-49   (hex)		Juniper Networks
+8CCB49     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -97402,6 +97414,30 @@ FCA23A     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
 				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
 				Huizhou  Guangdong  516025
 				CN
+
+28-23-E2   (hex)		Feitian Technologies Co., Ltd
+2823E2     (base 16)		Feitian Technologies Co., Ltd
+				Floor 17, Tower B, Huizhi Mansion, No.9 Xueqing Rd, Haidian District
+				Beijing    100085
+				CN
+
+B4-18-68   (hex)		Murata Manufacturing Co., Ltd.
+B41868     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
+88-8D-9B   (hex)		Celestica Platform and Cloud Solution Malaysia Sdn Bhd
+888D9B     (base 16)		Celestica Platform and Cloud Solution Malaysia Sdn Bhd
+				Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim
+				Kulim    09090
+				MY
+
+94-8A-9F   (hex)		Zabidou Pty Ltd
+948A9F     (base 16)		Zabidou Pty Ltd
+				Level 3, 173 Pacific Highway
+				North Sydney  NSW  2060
+				AU
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -146012,6 +146048,30 @@ E8E65D     (base 16)		ACCTON TECHNOLOGY CORPORATION
 				Mountain View    94043
 				US
 
+A8-ED-69   (hex)		Honor Device Co., Ltd.
+A8ED69     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+48-FA-E8   (hex)		Honor Device Co., Ltd.
+48FAE8     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+FC-5A-15   (hex)		WNC Corporation
+FC5A15     (base 16)		WNC Corporation
+				No.20,Park Avenue II,Hsinchu Science Park
+				Hsin-Chu  R.O.C.  308
+				TW
+
+08-1A-D7   (hex)		Sichuan Heentai Semiconductor Co.,Ltd.
+081AD7     (base 16)		Sichuan Heentai Semiconductor Co.,Ltd.
+				Empeter Intelligent Manufacturing Industrial Park, Chuanshan District, Suining City, Sichuan Province,China
+				Suning  Sichuan  629000
+				CN
+
 50-A3-D5   (hex)		Microchip Technology Inc.
 50A3D5     (base 16)		Microchip Technology Inc.
 				2355 W. Chandler Blvd.
@@ -146023,6 +146083,12 @@ E8E65D     (base 16)		ACCTON TECHNOLOGY CORPORATION
 				Building 18th, No.177 Fulian 2nd Road, Baoshan District, Shanghai, 201906
 				Shanghai  Shanghai  201906
 				CN
+
+F4-2A-DC   (hex)		TP-Link Systems Inc.
+F42ADC     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -195095,11 +195161,11 @@ EC1BF1     (base 16)		Sagemcom Broadband SAS
 				San Francisco    94158
 				US
 
-E0-38-B0   (hex)		Cisco Systems, Inc
-E038B0     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose   CA  94568
-				US
+28-47-47   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+284747     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
+				HO CHI MINH CITY  HO CHI MINH  820000
+				VN
 
 C0-BA-ED   (hex)		Baovix Technology Co.,Ltd
 C0BAED     (base 16)		Baovix Technology Co.,Ltd
@@ -195119,23 +195185,41 @@ A8D88D     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Hong Kong  Hong Kong  999077
 				HK
 
-28-47-47   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
-284747     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
-				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
-				HO CHI MINH CITY  HO CHI MINH  820000
-				VN
-
 8C-1A-47   (hex)		Liteon Technology Corporation
 8C1A47     (base 16)		Liteon Technology Corporation
 				4F, 90, Chien 1 Road
 				New Taipei City  Taiwan  23585
 				TW
 
+E0-38-B0   (hex)		Cisco Systems, Inc
+E038B0     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
+				US
+
 D8-9E-81   (hex)		SKY UK LIMITED
 D89E81     (base 16)		SKY UK LIMITED
 				Grant Way
 				Isleworth  Middlesex  TW7 5QD
 				GB
+
+40-C0-3A   (hex)		TP-Link Systems Inc.
+40C03A     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+68-BA-E6   (hex)		TP-Link Systems Inc.
+68BAE6     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+48-5F-85   (hex)		Juniper Networks
+485F85     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -243763,3 +243847,15 @@ E82FC6     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				No.55 Youshen Road, Yunlin Street, Xishan District
 				WUXI  JIANGSU  214101
 				CN
+
+90-15-83   (hex)		InnoCAT Ltd.
+901583     (base 16)		InnoCAT Ltd.
+				25 Hameyasdim Street
+				Kfar Yehoshua    3658200
+				IL
+
+44-75-4C   (hex)		IEEE Registration Authority
+44754C     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US

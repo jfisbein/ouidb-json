@@ -149713,6 +149713,17 @@
     }
   },
   {
+    "prefix": "081AD7",
+    "organization": {
+      "name": "Sichuan Heentai Semiconductor Ltd",
+      "address": {
+        "line1": "Empeter Intelligent Manufacturing Industrial Park, Chuanshan District, Suining City, Sichuan Province, China",
+        "line2": "Suning Sichuan 629000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "081AFD",
     "organization": {
       "name": "Huawei Device Ltd",
@@ -187451,6 +187462,17 @@
     }
   },
   {
+    "prefix": "2823E2",
+    "organization": {
+      "name": "Feitian Technologies Ltd",
+      "address": {
+        "line1": "Floor 17, Tower B, Huizhi Mansion, No.9 Xueqing Rd, Haidian District",
+        "line2": "Beijing 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "2823F5",
     "organization": {
       "name": "China Mobile (hangzhou) Information Technology Ltd",
@@ -219711,6 +219733,17 @@
     }
   },
   {
+    "prefix": "40C03A",
+    "organization": {
+      "name": "Tp-link Systems Inc",
+      "address": {
+        "line1": "10 Mauchly",
+        "line2": "Irvine CA 92618",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "40C0EE",
     "organization": {
       "name": "365mesh Pty Ltd",
@@ -223150,6 +223183,17 @@
         "line1": "1-7-1 Konan Minato-ku",
         "line2": "Tokyo 108-0075",
         "countryCode": "JP"
+      }
+    }
+  },
+  {
+    "prefix": "44754C",
+    "organization": {
+      "name": "Ieee Registration Authority",
+      "address": {
+        "line1": "445 Hoes Lane",
+        "line2": "Piscataway NJ 08554",
+        "countryCode": "US"
       }
     }
   },
@@ -227484,6 +227528,17 @@
     }
   },
   {
+    "prefix": "485F85",
+    "organization": {
+      "name": "Juniper Networks",
+      "address": {
+        "line1": "1133 Innovation Way",
+        "line2": "Sunnyvale CA 94089",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "485F99",
     "organization": {
       "name": "Cloud Network Technology (samoa) Limited",
@@ -230371,6 +230426,17 @@
       "address": {
         "line1": "No.5 Dongxin Road",
         "line2": "Wuhan Hubei 430074",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "48FAE8",
+    "organization": {
+      "name": "Honor Device Ltd",
+      "address": {
+        "line1": "Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District",
+        "line2": "Shenzhen Guangdong 518040",
         "countryCode": "CN"
       }
     }
@@ -267234,6 +267300,17 @@
         "line1": "201 B Building 4 Shijie, Chashu Industry 505 Block, Baoan Airport Sanwei Community, Hangcheng Street Baoan area.",
         "line2": "Shenzhen Guangdong 518000",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "68BAE6",
+    "organization": {
+      "name": "Tp-link Systems Inc",
+      "address": {
+        "line1": "10 Mauchly",
+        "line2": "Irvine CA 92618",
+        "countryCode": "US"
       }
     }
   },
@@ -305856,6 +305933,17 @@
     }
   },
   {
+    "prefix": "888D9B",
+    "organization": {
+      "name": "Celestica Platform and Cloud Solution Malaysia Sdn Bhd",
+      "address": {
+        "line1": "Plot 1, No 13, Jalan Hi-tech 9/1 Zon Industri Fasa 3a, Kulim Hi-tech Park Kulim",
+        "line2": "Kulim 09090",
+        "countryCode": "MY"
+      }
+    }
+  },
+  {
     "prefix": "888E68",
     "organization": {
       "name": "Huawei Device Ltd",
@@ -311853,6 +311941,17 @@
     }
   },
   {
+    "prefix": "8CCB49",
+    "organization": {
+      "name": "Juniper Networks",
+      "address": {
+        "line1": "1133 Innovation Way",
+        "line2": "Sunnyvale CA 94089",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "8CCBDF",
     "organization": {
       "name": "Foxconn Interconnect Technology",
@@ -313334,6 +313433,17 @@
         "line1": "445 Hoes Lane",
         "line2": "Piscataway NJ 08554",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "901583",
+    "organization": {
+      "name": "Innocat Ltd",
+      "address": {
+        "line1": "25 Hameyasdim Street",
+        "line2": "Kfar Yehoshua 3658200",
+        "countryCode": "IL"
       }
     }
   },
@@ -320396,6 +320506,17 @@
         "line1": "1 Infinite Loop",
         "line2": "Cupertino CA 95014",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "948A9F",
+    "organization": {
+      "name": "Zabidou Pty Ltd",
+      "address": {
+        "line1": "Level 3, 173 Pacific Highway",
+        "line2": "North Sydney Nsw 2060",
+        "countryCode": "AU"
       }
     }
   },
@@ -346092,6 +346213,17 @@
     }
   },
   {
+    "prefix": "A8ED69",
+    "organization": {
+      "name": "Honor Device Ltd",
+      "address": {
+        "line1": "Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District",
+        "line2": "Shenzhen Guangdong 518040",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "A8ED71",
     "organization": {
       "name": "Analogue Enterprises Limited",
@@ -356646,6 +356778,17 @@
         "line1": "1 Hacker Way",
         "line2": "Menlo Park CA 94025",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "B41868",
+    "organization": {
+      "name": "Murata Manufacturing Ltd",
+      "address": {
+        "line1": "1-10-1, Higashikotari",
+        "line2": "Nagaokakyo-shi Kyoto 617-8555",
+        "countryCode": "JP"
       }
     }
   },
@@ -372330,6 +372473,17 @@
       "address": {
         "line1": "107 Otis st",
         "line2": "Northborough MA 01532",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "C076B3",
+    "organization": {
+      "name": "Tp-link Systems Inc",
+      "address": {
+        "line1": "10 Mauchly",
+        "line2": "Irvine CA 92618",
         "countryCode": "US"
       }
     }
@@ -432332,6 +432486,17 @@
     }
   },
   {
+    "prefix": "F42ADC",
+    "organization": {
+      "name": "Tp-link Systems Inc",
+      "address": {
+        "line1": "10 Mauchly",
+        "line2": "Irvine CA 92618",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "F42B48",
     "organization": {
       "name": "Ubiqam",
@@ -443235,6 +443400,17 @@
         "line1": "5453 Great America Parkway",
         "line2": "Santa Clara CA 95054",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "FC5A15",
+    "organization": {
+      "name": "WNC Corporation",
+      "address": {
+        "line1": "No.20, Park Avenue Ii, Hsinchu Science Park",
+        "line2": "Hsin-chu R.O.C. 308",
+        "countryCode": "TW"
       }
     }
   },
