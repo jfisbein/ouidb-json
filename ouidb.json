@@ -145292,6 +145292,17 @@
     }
   },
   {
+    "prefix": "049014",
+    "organization": {
+      "name": "TR Electronic GmbH",
+      "address": {
+        "line1": "Eglishalde 6",
+        "line2": "Trossingen 78647",
+        "countryCode": "DE"
+      }
+    }
+  },
+  {
     "prefix": "049081",
     "organization": {
       "name": "Pensando Systems Inc",
@@ -159578,6 +159589,17 @@
         "line1": "2 Corporate Center Dr.",
         "line2": "Melville NY 11747",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "1030A8",
+    "organization": {
+      "name": "Zhanglian Technology (shenzhen) Ltd",
+      "address": {
+        "line1": "6/F, Building A, Zhonghuifu R\u0026d Industrial Park, No.1 Langjing Road, Longhua District, Shenzhen, Guangdong, China",
+        "line2": "Shenzhen Guangdong 518000",
+        "countryCode": "CN"
       }
     }
   },
@@ -196834,6 +196856,17 @@
     }
   },
   {
+    "prefix": "301329",
+    "organization": {
+      "name": "Shenzhen Bilian Electronic Ltd",
+      "address": {
+        "line1": "Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District",
+        "line2": "Shenzhen City Guangdong Province 518000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "301389",
     "organization": {
       "name": "Siemens AG, Automations \u0026 Drives",
@@ -208328,6 +208361,17 @@
         "line1": "8f, No 1559, Zuchongzhi Road",
         "line2": "Shanghai 201203",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "386676",
+    "organization": {
+      "name": "E-flops LLC",
+      "address": {
+        "line1": "ter. Highway Baltia, 26th Km, House 5, Building 3, Unit Ii, Office 501",
+        "line2": "Krasnogorsk Moscow Region 143421",
+        "countryCode": "RU"
       }
     }
   },
@@ -232968,6 +233012,17 @@
         "line1": "Akamondori Bld., 30-20, Ohsu 3-chome, Naka-ku",
         "line2": "Nagoya Aichi Pref. 460-8315",
         "countryCode": "JP"
+      }
+    }
+  },
+  {
+    "prefix": "4C86CB",
+    "organization": {
+      "name": "Azurewave Technology Inc",
+      "address": {
+        "line1": "8F., No. 94, Baozhong Rd.",
+        "line2": "New Taipei City Taiwan 231",
+        "countryCode": "TW"
       }
     }
   },
@@ -263587,6 +263642,17 @@
     }
   },
   {
+    "prefix": "64F008",
+    "organization": {
+      "name": "Skylink Next Global Private Limited",
+      "address": {
+        "line1": "3, Rajdanga Chakraborty Para, 1st Floor, Near Acroplis Mall, Kolkata - 700107",
+        "line2": "Kolkata West Bengal 700107",
+        "countryCode": "IN"
+      }
+    }
+  },
+  {
     "prefix": "64F0AD",
     "organization": {
       "name": "Zhejiang Tmall Technology Ltd",
@@ -272644,6 +272710,17 @@
         "line1": "Activlab",
         "line2": "Blackburn Lancashire Bb1 5sn",
         "countryCode": "GB"
+      }
+    }
+  },
+  {
+    "prefix": "6CDD07",
+    "organization": {
+      "name": "Sichuan Ai-link Technology Ltd",
+      "address": {
+        "line1": "Anzhou, Industrial Park",
+        "line2": "Mianyang Sichuan 622650",
+        "countryCode": "CN"
       }
     }
   },
@@ -348544,6 +348621,17 @@
     }
   },
   {
+    "prefix": "AC611E",
+    "organization": {
+      "name": "DJI Osmo Technology Ltd",
+      "address": {
+        "line1": "Tower 1, Dji Sky City, No. 55 Xianyuan Road, Xili Community, Xili Subdistrict, Nanshan District",
+        "line2": "Shenzhen 518057",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "AC6123",
     "organization": {
       "name": "Drivven Inc",
@@ -354354,6 +354442,17 @@
       "address": {
         "line1": "129, Samsung-ro, Youngtongl-gu",
         "line2": "Suwon Gyeonggi-do 16677",
+        "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "B09A0E",
+    "organization": {
+      "name": "TSN Lab Inc",
+      "address": {
+        "line1": "Suite 1002, 10 Giheung-ro, Giheung-gu",
+        "line2": "Yongin-si Gyeonggi-do 16975",
         "countryCode": "KR"
       }
     }
@@ -374080,6 +374179,17 @@
     }
   },
   {
+    "prefix": "C0CEA4",
+    "organization": {
+      "name": "BLU Products Inc",
+      "address": {
+        "line1": "8600 NW 36th Street Suite 200",
+        "line2": "Miami FL 33166",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "C0CECD",
     "organization": {
       "name": "Apple",
@@ -381236,6 +381346,17 @@
         "line1": "The Pentagon",
         "line2": "Abingdon Oxfordshire Ox14 3yp",
         "countryCode": "GB"
+      }
+    }
+  },
+  {
+    "prefix": "C85091",
+    "organization": {
+      "name": "Performance Drone Works",
+      "address": {
+        "line1": "400 Diamond Dr NW",
+        "line2": "Huntsville AL 35806",
+        "countryCode": "US"
       }
     }
   },
@@ -400483,6 +400604,17 @@
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "D8488E",
+    "organization": {
+      "name": "Hutchison International",
+      "address": {
+        "line1": "15 Luna Place, Dundee Technology Park",
+        "line2": "Dundee Dundee Dd2 1tp",
+        "countryCode": "GB"
       }
     }
   },
@@ -429153,6 +429285,17 @@
         "line1": "9780 Patuxent Woods Drive",
         "line2": "Columbia Maryland 21046",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "F077B3",
+    "organization": {
+      "name": "Shenzhen Geekbuy E-commerce Ltd",
+      "address": {
+        "line1": "Warehouse 101h, No.49 South Wuhe Avenue, Wuhe Community, Bantian Street, Longgang District",
+        "line2": "Shenzhen Guangdong 518000",
+        "countryCode": "CN"
       }
     }
   },
