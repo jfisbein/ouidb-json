@@ -212501,6 +212501,17 @@
     }
   },
   {
+    "prefix": "3C370C",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "3C3712",
     "organization": {
       "name": "AVM Audiovisuelles Marketing und Computersysteme GmbH",
@@ -251100,6 +251111,17 @@
         "line1": "5 Peters Canyon Rd Suit 300",
         "line2": "Irvine CA 92606",
         "countryCode": "HK"
+      }
+    }
+  },
+  {
+    "prefix": "5C636C",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
       }
     }
   },
@@ -315780,6 +315802,17 @@
     }
   },
   {
+    "prefix": "908593",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "908674",
     "organization": {
       "name": "Sichuan Tianyi Comheart Telecom Ltd",
@@ -339386,6 +339419,17 @@
       "address": {
         "line1": "400 West Cesar Chavez",
         "line2": "Austin TX 78701",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "A46E17",
+    "organization": {
+      "name": "Cisco Systems Inc",
+      "address": {
+        "line1": "80 West Tasman Drive",
+        "line2": "San Jose CA 94568",
         "countryCode": "US"
       }
     }
