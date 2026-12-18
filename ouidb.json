@@ -180847,6 +180847,17 @@
     }
   },
   {
+    "prefix": "20B404",
+    "organization": {
+      "name": "Unionman Technology Ltd",
+      "address": {
+        "line1": "No.5, Huitai Road, Huinan High-tech Park, Huiao Highway",
+        "line2": "Huizhou Guangdong 516025",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "20B5C6",
     "organization": {
       "name": "Mimosa Networks",
@@ -188964,6 +188975,17 @@
         "line1": "2101, Floor 1-2, Building 9, Anzhen Xili District 3, Chaoyang District, Beijing",
         "line2": "Beijing 100029",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "2876F6",
+    "organization": {
+      "name": "Neuron Industries",
+      "address": {
+        "line1": "1301 N Broadway Ste 61929",
+        "line2": "Los Angeles CA 90012",
+        "countryCode": "US"
       }
     }
   },
@@ -221790,6 +221812,17 @@
     }
   },
   {
+    "prefix": "442CAE",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "442D49",
     "organization": {
       "name": "Extreme Networks Inc",
@@ -225801,6 +225834,17 @@
         "line1": "Advanced Technology Center P.O.B 539",
         "line2": "Haifa Haifa 31053",
         "countryCode": "IL"
+      }
+    }
+  },
+  {
+    "prefix": "44FDC8",
+    "organization": {
+      "name": "Armstrong International Inc",
+      "address": {
+        "line1": "816 Maple Street",
+        "line2": "Three Rivers MI 49093",
+        "countryCode": "US"
       }
     }
   },
@@ -230800,6 +230844,17 @@
       "address": {
         "line1": "1 Microsoft Way",
         "line2": "Redmond Washington 98052",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "4C0BF5",
+    "organization": {
+      "name": "Fantasia Trading LLC",
+      "address": {
+        "line1": "5350 Ontario Mills Pkwy, Suite 100",
+        "line2": "Ontario CA 91764",
         "countryCode": "US"
       }
     }
@@ -310629,6 +310684,17 @@
     }
   },
   {
+    "prefix": "8C7E7A",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "8C7EB3",
     "organization": {
       "name": "Lytro Inc",
@@ -348478,6 +348544,17 @@
     }
   },
   {
+    "prefix": "AC57A9",
+    "organization": {
+      "name": "Shenzhen Cudy Technology Ltd",
+      "address": {
+        "line1": "Room A606, Gaoxinqi Industrial Park, Baoan 67 Dist",
+        "line2": "Baoan 67 District, Shenzhen 518101",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "AC583B",
     "organization": {
       "name": "Human Assembler Inc",
@@ -352088,6 +352165,17 @@
       "address": {
         "line1": "12500 TI Blvd",
         "line2": "Dallas TX 75243",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "B011F8",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
         "countryCode": "US"
       }
     }
@@ -390668,6 +390756,17 @@
         "line1": "Internal Territory of The Urban Settlement of Mosrentgen, The Settlement of The Mosrentgen Factory, Building 1/10, Office 206",
         "line2": "Moscow 108820",
         "countryCode": "RU"
+      }
+    }
+  },
+  {
+    "prefix": "D040C1",
+    "organization": {
+      "name": "Mellanox Technologies Inc",
+      "address": {
+        "line1": "350 Oakmead Parkway, Suite 100",
+        "line2": "Sunnyvale CA 94085",
+        "countryCode": "US"
       }
     }
   },
@@ -439330,6 +439429,17 @@
         "line1": "Yaojin Park, Shui Tian No.4 Industrial Area Shiyan Tow",
         "line2": "Shenzhen Guangdong 518108",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "F884D0",
+    "organization": {
+      "name": "Dell Inc",
+      "address": {
+        "line1": "One Dell Way",
+        "line2": "Round Rock TX 78682",
+        "countryCode": "US"
       }
     }
   },
