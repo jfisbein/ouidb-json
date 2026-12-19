@@ -172704,6 +172704,17 @@
     }
   },
   {
+    "prefix": "18F0D9",
+    "organization": {
+      "name": "Mitsumi Electric Ltd",
+      "address": {
+        "line1": "2-11-2, Tsurumaki",
+        "line2": "Tama-shi Tokyo 206-8567",
+        "countryCode": "JP"
+      }
+    }
+  },
+  {
     "prefix": "18F0E4",
     "organization": {
       "name": "Xiaomi Communications Ltd",
@@ -189166,6 +189177,17 @@
     }
   },
   {
+    "prefix": "28826A",
+    "organization": {
+      "name": "Espressif Systems (singapore) Pte. Ltd",
+      "address": {
+        "line1": "1 Fusionopolis View#07-02eclipse",
+        "line2": "Singapore 138577",
+        "countryCode": "SG"
+      }
+    }
+  },
+  {
     "prefix": "28827C",
     "organization": {
       "name": "Bosch Automative products(Suzhou)Co., Ltd Changzhou Branch",
@@ -195669,6 +195691,17 @@
     }
   },
   {
+    "prefix": "2CD26A",
+    "organization": {
+      "name": "Rittal North America, LLC",
+      "address": {
+        "line1": "425 N. Martingale Rd.",
+        "line2": "Schaumburg IL 60193",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "2CD26B",
     "organization": {
       "name": "Fn-link Technology Limited",
@@ -196402,6 +196435,17 @@
         "line1": "4 Allée Des Messageries",
         "line2": "Bois-colombes Haut de Seine 92270",
         "countryCode": "FR"
+      }
+    }
+  },
+  {
+    "prefix": "2CFBD2",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
       }
     }
   },
@@ -226109,6 +226153,17 @@
     }
   },
   {
+    "prefix": "480CB8",
+    "organization": {
+      "name": "Phyn LLC",
+      "address": {
+        "line1": "21250 Hawthorne Boulevard Suite 500",
+        "line2": "Torrance CA 90501",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "480E13",
     "organization": {
       "name": "Ittim",
@@ -227534,6 +227589,17 @@
       "address": {
         "line1": "Block A, Lianfeng Creative Park, #2 Jisheng Rd., Nansha District",
         "line2": "Guangzhou Guangdong 511455",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "485C54",
+    "organization": {
+      "name": "zte Corporation",
+      "address": {
+        "line1": "12/F., Zte R\u0026d Building, Kejinan Road, Shenzhen, P.R.China",
+        "line2": "Shenzhen Guangdong 518057",
         "countryCode": "CN"
       }
     }
@@ -235805,6 +235871,17 @@
     }
   },
   {
+    "prefix": "5014BD",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "5014C1",
     "organization": {
       "name": "Huawei Technologies Ltd",
@@ -238852,6 +238929,17 @@
     }
   },
   {
+    "prefix": "50A75B",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "50A83A",
     "organization": {
       "name": "S Mobile Devices Limited",
@@ -240677,6 +240765,17 @@
         "line1": "Hermann-Bahlsen-Str. 11",
         "line2": "Barsinghausen Niedersachsen 30890",
         "countryCode": "DE"
+      }
+    }
+  },
+  {
+    "prefix": "540A0F",
+    "organization": {
+      "name": "Iotronix Technologies Sdn. Bhd",
+      "address": {
+        "line1": "No. 85a, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV.",
+        "line2": "Bayan Lepas Penang 11900",
+        "countryCode": "MY"
       }
     }
   },
@@ -256904,6 +257003,17 @@
     }
   },
   {
+    "prefix": "609147",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "6091F3",
     "organization": {
       "name": "Vivo Mobile Communication Ltd",
@@ -259683,6 +259793,17 @@
         "line1": "Rua Tambaqui, 180-b - Manaus - AM ¨C Brazil",
         "line2": "Manaus Manaus 69075-210",
         "countryCode": "BR"
+      }
+    }
+  },
+  {
+    "prefix": "641C8D",
+    "organization": {
+      "name": "zte Corporation",
+      "address": {
+        "line1": "12/F., Zte R\u0026d Building, Kejinan Road, Shenzhen, P.R.China",
+        "line2": "Shenzhen Guangdong 518057",
+        "countryCode": "CN"
       }
     }
   },
@@ -262472,6 +262593,17 @@
         "line1": "#94-1, Imsoo-dong",
         "line2": "Gumi Gyeongbuk 730-350",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "64B8A5",
+    "organization": {
+      "name": "Nanjing Risc-v Institute Ltd",
+      "address": {
+        "line1": "Room 303, Building C, 18 Ningshuang Road",
+        "line2": "Nanjing Jiangsu 210000",
+        "countryCode": "CN"
       }
     }
   },
@@ -278275,6 +278407,17 @@
     }
   },
   {
+    "prefix": "70FFA2",
+    "organization": {
+      "name": "LLC RZA Energy",
+      "address": {
+        "line1": "Ukraine, Kyiv, blvd. Vaclav Havela, Building 4, Building 45, Room 601.",
+        "line2": "Kyiv 03124",
+        "countryCode": "UA"
+      }
+    }
+  },
+  {
     "prefix": "7400E8",
     "organization": {
       "name": "Huawei Technologies Ltd",
@@ -281707,6 +281850,17 @@
     }
   },
   {
+    "prefix": "74A5E3",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "74A6CD",
     "organization": {
       "name": "Apple",
@@ -284684,6 +284838,17 @@
     }
   },
   {
+    "prefix": "783351",
+    "organization": {
+      "name": "Sichuan Changhong Electric Ltd",
+      "address": {
+        "line1": "35, East Mianxing Road, High-tech Park",
+        "line2": "Mianyang Sichuan 621000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "7833C6",
     "organization": {
       "name": "Samsung Electronics Ltd",
@@ -286429,6 +286594,17 @@
         "line1": "5f, Building 3?No. 401 Caobao Road, Xuhui District, Shanghai, China",
         "line2": "Shanghai Shanghai 200233",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "788B54",
+    "organization": {
+      "name": "Telink Micro LLC",
+      "address": {
+        "line1": "2975 Scott Blvd #120",
+        "line2": "Santa Clara CA 95054",
+        "countryCode": "US"
       }
     }
   },
@@ -302678,6 +302854,17 @@
     }
   },
   {
+    "prefix": "84DB64",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "84DB9E",
     "organization": {
       "name": "Pink Nectarine Health AB",
@@ -306391,6 +306578,17 @@
         "line1": "#94-1, Imsoo-dong",
         "line2": "Gumi Gyeongbuk 730-350",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "889B74",
+    "organization": {
+      "name": "zte Corporation",
+      "address": {
+        "line1": "12/F., Zte R\u0026d Building, Kejinan Road, Shenzhen, P.R.China",
+        "line2": "Shenzhen Guangdong 518057",
+        "countryCode": "CN"
       }
     }
   },
@@ -326411,6 +326609,17 @@
     }
   },
   {
+    "prefix": "98B01F",
+    "organization": {
+      "name": "Shenzhen Jielong Storage Technology Ltd",
+      "address": {
+        "line1": "Room 601, Building 3, Yufengda Industrial Park, No. 1008 Guangqiao Avenue, Yulü Community, Yutang Subdistrict, Guangming District",
+        "line2": "Shenzhen Guangdong 518000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "98B039",
     "organization": {
       "name": "Nokia",
@@ -331737,6 +331946,17 @@
       "address": {
         "line1": "Building 19, Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District",
         "line2": "Fuzhou 35000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "9CCF61",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
         "countryCode": "CN"
       }
     }
@@ -338431,6 +338651,17 @@
         "line1": "26, Hanamsandan 5beon-ro",
         "line2": "Gwangju Gwangsan-gu 506-731",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "A436FE",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
       }
     }
   },
@@ -368617,6 +368848,17 @@
         "line1": "1 Infinite Loop",
         "line2": "Cupertino CA 95014",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "BC89B6",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
       }
     }
   },
@@ -405257,6 +405499,17 @@
     }
   },
   {
+    "prefix": "DC3918",
+    "organization": {
+      "name": "Ieee Registration Authority",
+      "address": {
+        "line1": "445 Hoes Lane",
+        "line2": "Piscataway NJ 08554",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "DC396F",
     "organization": {
       "name": "AVM Audiovisuelles Marketing und Computersysteme GmbH",
@@ -406535,6 +406788,17 @@
       "address": {
         "line1": "#94-1, Imsoo-dong",
         "line2": "Gumi Gyeongbuk 730-350",
+        "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "DC8A43",
+    "organization": {
+      "name": "EFM Networks",
+      "address": {
+        "line1": "6th Floor, Benposra II B/D 15, Jukjeon-ro, Giheung-gu",
+        "line2": "Yongin-si Kyunggi-do 16897",
         "countryCode": "KR"
       }
     }
@@ -408328,6 +408592,17 @@
         "line1": "Kleinwoellmiss 53",
         "line2": "St. Martin a. W. Styria A-8580",
         "countryCode": "AT"
+      }
+    }
+  },
+  {
+    "prefix": "DCE7FC",
+    "organization": {
+      "name": "Hanshow America Inc",
+      "address": {
+        "line1": "5801 Headquarters Dr, Suite 950",
+        "line2": "Plano TX 75024",
+        "countryCode": "US"
       }
     }
   },
@@ -418851,6 +419126,17 @@
     }
   },
   {
+    "prefix": "E83269",
+    "organization": {
+      "name": "Cloud Network Technology Singapore PTE. Ltd",
+      "address": {
+        "line1": "B22 Building, NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China",
+        "line2": "Nanning Guangxi 530007",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "E8330D",
     "organization": {
       "name": "Xaptec GmbH",
@@ -420974,6 +421260,17 @@
     }
   },
   {
+    "prefix": "E8A888",
+    "organization": {
+      "name": "Shenzhen Skyworth Digital Technology Ltd",
+      "address": {
+        "line1": "4f, Block A, Skyworth?building",
+        "line2": "Shenzhen Guangdong 518057",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "E8A927",
     "organization": {
       "name": "Lear",
@@ -423016,6 +423313,17 @@
         "line1": "Room 101, 1/F, Unit C, Building 1, No.57 Jiang\u0027er Road, Changhe Street, Binjiang District, Hangzhou, Zhejiang, P.R.China",
         "line2": "Hangzhou Zhejiang 310052",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "EC0BC9",
+    "organization": {
+      "name": "Espressif Systems (singapore) Pte. Ltd",
+      "address": {
+        "line1": "1 Fusionopolis View#07-02eclipse",
+        "line2": "Singapore 138577",
+        "countryCode": "SG"
       }
     }
   },
@@ -433395,6 +433703,17 @@
         "line1": "No.239, Sec.2, Ti Ding Blvd.",
         "line2": "Taipei Taipei",
         "countryCode": "TW"
+      }
+    }
+  },
+  {
+    "prefix": "F44D3D",
+    "organization": {
+      "name": "Huawei Technologies Ltd",
+      "address": {
+        "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
+        "line2": "Dongguan 523808",
+        "countryCode": "CN"
       }
     }
   },
