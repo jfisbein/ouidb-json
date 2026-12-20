@@ -298786,6 +298786,17 @@
     }
   },
   {
+    "prefix": "80FDEB",
+    "organization": {
+      "name": "Shanghai Freedom-chips Microelectronics Ltd",
+      "address": {
+        "line1": "Room 501, F5, Building 3, No.50 Maoyuan Rd, Fengxian District",
+        "line2": "Shanghai Shanghai 201400",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "80FF60",
     "organization": {
       "name": "Huawei Technologies Ltd",
@@ -362120,6 +362131,17 @@
         "line1": "No.2 of Xincheng Road, Songshan Lake Zone",
         "line2": "Dongguan Guangdong 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "B82C33",
+    "organization": {
+      "name": "Sllink",
+      "address": {
+        "line1": "12f, No287, Sec2, Kwang-fu Rd",
+        "line2": "Hsin-chu 300",
+        "countryCode": "TW"
       }
     }
   },

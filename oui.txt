@@ -49178,17 +49178,23 @@ C076B3     (base 16)		TP-Link Systems Inc.
 				Sunnyvale  CA  94089
 				US
 
+84-DB-64   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+84DB64     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+DC-E7-FC   (hex)		hanshow America Inc.
+DCE7FC     (base 16)		hanshow America Inc.
+				5801 Headquarters Dr, Suite 950
+				plano  TX  75024
+				US
+
 10-30-A8   (hex)		Zhanglian Technology (Shenzhen) Co., Ltd.
 1030A8     (base 16)		Zhanglian Technology (Shenzhen) Co., Ltd.
 				6/F, Building A, Zhonghuifu R&D Industrial Park, No.1 Langjing Road, Longhua District, Shenzhen, Guangdong, China
 				Shenzhen  Guangdong  518000
 				CN
-
-90-85-93   (hex)		Cisco Systems, Inc
-908593     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose   CA  94568
-				US
 
 8C-7E-7A   (hex)		Mellanox Technologies, Inc.
 8C7E7A     (base 16)		Mellanox Technologies, Inc.
@@ -49208,29 +49214,29 @@ E8A888     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 				Shenzhen  Guangdong  518057
 				CN
 
-DC-39-18   (hex)		IEEE Registration Authority
-DC3918     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 78-33-51   (hex)		SICHUAN CHANGHONG ELECTRIC CO LTD
 783351     (base 16)		SICHUAN CHANGHONG ELECTRIC CO LTD
 				35,East Mianxing Road,high-tech park
 				Mianyang  SICHUAN  621000
 				CN
 
-84-DB-64   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-84DB64     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-DC-E7-FC   (hex)		hanshow America Inc.
-DCE7FC     (base 16)		hanshow America Inc.
-				5801 Headquarters Dr, Suite 950
-				plano  TX  75024
+90-85-93   (hex)		Cisco Systems, Inc
+908593     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose   CA  94568
 				US
+
+DC-39-18   (hex)		IEEE Registration Authority
+DC3918     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+B8-2C-33   (hex)		SLLINK
+B82C33     (base 16)		SLLINK
+				12F,No287,Sec2,Kwang-Fu Rd
+				Hsin-Chu     300
+				TW
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -195513,6 +195519,12 @@ BC89B6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 50A75B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
+				CN
+
+80-FD-EB   (hex)		Shanghai Freedom-chips Microelectronics Co.,Ltd
+80FDEB     (base 16)		Shanghai Freedom-chips Microelectronics Co.,Ltd
+				Room 501, F5, Building 3, No.50 Maoyuan Rd, Fengxian District
+				Shanghai  Shanghai  201400
 				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
