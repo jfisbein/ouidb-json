@@ -357508,6 +357508,17 @@
     }
   },
   {
+    "prefix": "B4279B",
+    "organization": {
+      "name": "Beijing Xiaomi Electronics Ltd",
+      "address": {
+        "line1": "Xiaomi Campus No. 33 Xi Erqi Middle Roadhaidian District",
+        "line2": "Beijing Beijing 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "B42802",
     "organization": {
       "name": "Intel Corporate",
@@ -365096,6 +365107,17 @@
       "address": {
         "line1": "Room204, Scientific Research Building, Tsinghua Hi-tech Park, No.13 Langshan Road, Nanshan District",
         "line2": "Shenzhen Guangdong 518067",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "B8CCCC",
+    "organization": {
+      "name": "Shanghai Xinjingwei Intelligent Technology Ltd",
+      "address": {
+        "line1": "Building C, No. 888, Huanhu West 2nd Road, Lingang New Area, China (shanghai) Free Trade Zone",
+        "line2": "Shanghai 201306",
         "countryCode": "CN"
       }
     }
