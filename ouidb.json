@@ -112453,6 +112453,17 @@
     }
   },
   {
+    "prefix": "0037CC",
+    "organization": {
+      "name": "Altobeam Inc",
+      "address": {
+        "line1": "B808, Tsinghua Tongfang Hi-tech Plaza, Haidian",
+        "line2": "Beijing Beijing 100083",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "0038DF",
     "organization": {
       "name": "Cisco Systems Inc",
@@ -135734,6 +135745,17 @@
     }
   },
   {
+    "prefix": "00CDE5",
+    "organization": {
+      "name": "Juniper Networks",
+      "address": {
+        "line1": "1133 Innovation Way",
+        "line2": "Sunnyvale CA 94089",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "00CDFE",
     "organization": {
       "name": "Apple",
@@ -155735,6 +155757,17 @@
       "address": {
         "line1": "No.555 Qianmo Road",
         "line2": "Hangzhou Zhejiang 310052",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "0C7718",
+    "organization": {
+      "name": "Altobeam Inc",
+      "address": {
+        "line1": "B808, Tsinghua Tongfang Hi-tech Plaza, Haidian",
+        "line2": "Beijing Beijing 100083",
         "countryCode": "CN"
       }
     }
@@ -193308,6 +193341,17 @@
     }
   },
   {
+    "prefix": "2C4F8B",
+    "organization": {
+      "name": "GN A/S",
+      "address": {
+        "line1": "Lautrupbjerg 7",
+        "line2": "Ballerup 2750",
+        "countryCode": "DK"
+      }
+    }
+  },
+  {
     "prefix": "2C5089",
     "organization": {
       "name": "Shenzhen Kaixuan Visual Technology Co., Limited",
@@ -202531,6 +202575,17 @@
     }
   },
   {
+    "prefix": "344086",
+    "organization": {
+      "name": "Silicon Laboratories",
+      "address": {
+        "line1": "400 West Cesar Chavez",
+        "line2": "Austin TX 78701",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "3440B5",
     "organization": {
       "name": "IBM",
@@ -209824,6 +209879,17 @@
         "line1": "445 Hoes Lane",
         "line2": "Piscataway NJ 08554",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "38B1B6",
+    "organization": {
+      "name": "Shanghai Yuxun Network Technology Ltd",
+      "address": {
+        "line1": "Room 510, 5f, Building 7, No.200 Tianlin Rd, Xuhui District, Shanghai, China",
+        "line2": "Shanghai 200233",
+        "countryCode": "CN"
       }
     }
   },
@@ -232224,6 +232290,17 @@
     }
   },
   {
+    "prefix": "4C5803",
+    "organization": {
+      "name": "NXP Semiconductors Taiwan Ltd",
+      "address": {
+        "line1": "No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan",
+        "line2": "Nanzi Dist. Kaohsiung 811643",
+        "countryCode": "TW"
+      }
+    }
+  },
+  {
     "prefix": "4C5A40",
     "organization": {
       "name": "CIG Shanghai Ltd",
@@ -246910,6 +246987,17 @@
     }
   },
   {
+    "prefix": "586B45",
+    "organization": {
+      "name": "Silicon Laboratories",
+      "address": {
+        "line1": "400 West Cesar Chavez",
+        "line2": "Austin TX 78701",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "586C25",
     "organization": {
       "name": "Intel Corporate",
@@ -259595,6 +259683,17 @@
         "line1": "6450 Sequence Drive",
         "line2": "San Diego CA 92121",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "6412AA",
+    "organization": {
+      "name": "Fiberhome Telecommunication Technologies Ltd",
+      "address": {
+        "line1": "No.5 Dongxin Road",
+        "line2": "Wuhan Hubei 430074",
+        "countryCode": "CN"
       }
     }
   },
@@ -286198,6 +286297,17 @@
         "line1": "445 Hoes Lane",
         "line2": "Piscataway NJ 08554",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "78736B",
+    "organization": {
+      "name": "NXP Semiconductors Taiwan Ltd",
+      "address": {
+        "line1": "No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan",
+        "line2": "Nanzi Dist. Kaohsiung 811643",
+        "countryCode": "TW"
       }
     }
   },
@@ -324823,7 +324933,7 @@
   {
     "prefix": "9842AB",
     "organization": {
-      "name": "GN Hearing A/S",
+      "name": "GN A/S",
       "address": {
         "line1": "Lautrupbjerg 7",
         "line2": "Ballerup 2750",
@@ -345556,7 +345666,7 @@
   {
     "prefix": "A8A913",
     "organization": {
-      "name": "GN Hearing A/S",
+      "name": "GN A/S",
       "address": {
         "line1": "Lautrupbjerg 7",
         "line2": "Ballerup 2750",
@@ -358791,6 +358901,17 @@
         "line1": "#94-1, Imsoo-dong",
         "line2": "Gumi Gyeongbuk 730-350",
         "countryCode": "KR"
+      }
+    }
+  },
+  {
+    "prefix": "B4717E",
+    "organization": {
+      "name": "Hangzhou Hikvision Digital Technology Ltd",
+      "address": {
+        "line1": "No.555 Qianmo Road",
+        "line2": "Hangzhou Zhejiang 310052",
+        "countryCode": "CN"
       }
     }
   },
@@ -387815,7 +387936,7 @@
   {
     "prefix": "CC896C",
     "organization": {
-      "name": "GN Hearing A/S",
+      "name": "GN A/S",
       "address": {
         "line1": "Lautrupbjerg 7",
         "line2": "Ballerup 2750",
@@ -405785,6 +405906,17 @@
     }
   },
   {
+    "prefix": "DC47C8",
+    "organization": {
+      "name": "Fiberhome Telecommunication Technologies Ltd",
+      "address": {
+        "line1": "No.5 Dongxin Road",
+        "line2": "Wuhan Hubei 430074",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "DC48B2",
     "organization": {
       "name": "Baraja Pty. Ltd",
@@ -408603,6 +408735,17 @@
         "line1": "9, Academician Semenov Prospect",
         "line2": "Chernogolovka Moscow Region 142432",
         "countryCode": "RU"
+      }
+    }
+  },
+  {
+    "prefix": "DCE580",
+    "organization": {
+      "name": "Juniper Networks",
+      "address": {
+        "line1": "1133 Innovation Way",
+        "line2": "Sunnyvale CA 94089",
+        "countryCode": "US"
       }
     }
   },
@@ -439417,6 +439560,17 @@
       "address": {
         "line1": "#019, 9th Floor, Building 6, 33 Xi\u0027erqi Middle Road",
         "line2": "Beijing Haidian District 100085",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "F8716A",
+    "organization": {
+      "name": "Fiberhome Telecommunication Technologies Ltd",
+      "address": {
+        "line1": "No.5 Dongxin Road",
+        "line2": "Wuhan Hubei 430074",
         "countryCode": "CN"
       }
     }
