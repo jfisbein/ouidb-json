@@ -128323,6 +128323,17 @@
     }
   },
   {
+    "prefix": "0093A2",
+    "organization": {
+      "name": "Maritime Infrastructure Partners",
+      "address": {
+        "line1": "59 Maple Street",
+        "line2": "Sugar Grove IL 60554",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "0094A1",
     "organization": {
       "name": "F5 Inc",
@@ -161991,6 +162002,17 @@
     }
   },
   {
+    "prefix": "10ACA5",
+    "organization": {
+      "name": "Jiangxi Risound Electronics Ltd",
+      "address": {
+        "line1": "No 271, Innovation Avenue, Jinggangshan Economic And Technological Development Zone",
+        "line2": "Ji\u0027an Jiangxi 343100",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "10AE60",
     "organization": {
       "name": "Amazon Technologies Inc",
@@ -178849,6 +178871,17 @@
     }
   },
   {
+    "prefix": "203F11",
+    "organization": {
+      "name": "Eero Inc",
+      "address": {
+        "line1": "660 3rd Street",
+        "line2": "San Francisco CA 94107",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "204005",
     "organization": {
       "name": "Feno GmbH",
@@ -187491,6 +187524,17 @@
         "line1": "No.2 Xin Cheng Road, Room R6, Songshan Lake Technology Park",
         "line2": "Dongguan 523808",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "281E6F",
+    "organization": {
+      "name": "EM Microelectronic",
+      "address": {
+        "line1": "Rue Des Sors 3",
+        "line2": "Marin-epagnier Neuchatel 2074",
+        "countryCode": "CH"
       }
     }
   },
@@ -221731,6 +221775,17 @@
         "line1": "No. 8 Yangliu North Road, Yubei District, Chongqing, China",
         "line2": "Chong Qing Chong Qing 401120",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "4422AA",
+    "organization": {
+      "name": "Nokia",
+      "address": {
+        "line1": "600 March Road",
+        "line2": "Kanata Ontario K2k 2e6",
+        "countryCode": "CA"
       }
     }
   },
@@ -278183,6 +278238,17 @@
         "line1": "17 Route de la Reine",
         "line2": "Boulogne-billancourt 92100",
         "countryCode": "FR"
+      }
+    }
+  },
+  {
+    "prefix": "70EE86",
+    "organization": {
+      "name": "Eero Inc",
+      "address": {
+        "line1": "660 3rd Street",
+        "line2": "San Francisco CA 94107",
+        "countryCode": "US"
       }
     }
   },
@@ -376610,6 +376676,17 @@
     }
   },
   {
+    "prefix": "C43884",
+    "organization": {
+      "name": "Nokia",
+      "address": {
+        "line1": "600 March Road",
+        "line2": "Kanata Ontario K2k 2e6",
+        "countryCode": "CA"
+      }
+    }
+  },
+  {
     "prefix": "C438D3",
     "organization": {
       "name": "Tagatec Ltd",
@@ -410825,6 +410902,17 @@
         "line1": "B4 Bldg.Haoshan 1st Industry Park",
         "line2": "Shenzhen Guangdong 518104",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "E0522E",
+    "organization": {
+      "name": "EM Microelectronic",
+      "address": {
+        "line1": "Rue Des Sors 3",
+        "line2": "Marin-epagnier Neuchatel 2074",
+        "countryCode": "CH"
       }
     }
   },

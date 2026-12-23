@@ -49250,6 +49250,24 @@ A8A913     (base 16)		GN A/S
 				Austin  TX  78701
 				US
 
+C4-38-84   (hex)		Nokia
+C43884     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+28-1E-6F   (hex)		EM Microelectronic
+281E6F     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
+10-AC-A5   (hex)		Jiangxi Risound Electronics Co.,LTD
+10ACA5     (base 16)		Jiangxi Risound Electronics Co.,LTD
+				No 271,innovation Avenue, Jinggangshan economic and Technological Development Zone
+				Ji'an  Jiangxi  343100
+				CN
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -97571,10 +97589,28 @@ F077B3     (base 16)		Shenzhen Geekbuy E-commerce Co., Ltd.
 				San Jose   CA  94568
 				US
 
-64-1C-8D   (hex)		zte corporation
-641C8D     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
+78-73-6B   (hex)		NXP Semiconductors Taiwan Ltd.
+78736B     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
+0C-77-18   (hex)		AltoBeam Inc.
+0C7718     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+00-37-CC   (hex)		AltoBeam Inc.
+0037CC     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+DC-47-C8   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+DC47C8     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
 				CN
 
 98-B0-1F   (hex)		Shenzhen Jielong Storage Technology Co., Ltd
@@ -97601,34 +97637,22 @@ E83269     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				Nanning  Guangxi  530007
 				CN
 
-78-73-6B   (hex)		NXP Semiconductors Taiwan Ltd.
-78736B     (base 16)		NXP Semiconductors Taiwan Ltd.
-				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
-				Nanzi Dist.  Kaohsiung  811643
-				TW
-
-0C-77-18   (hex)		AltoBeam Inc.
-0C7718     (base 16)		AltoBeam Inc.
-				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
-				Beijing  Beijing  100083
-				CN
-
-00-37-CC   (hex)		AltoBeam Inc.
-0037CC     (base 16)		AltoBeam Inc.
-				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
-				Beijing  Beijing  100083
-				CN
-
-DC-47-C8   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-DC47C8     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
+64-1C-8D   (hex)		zte corporation
+641C8D     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
 				CN
 
 DC-E5-80   (hex)		Juniper Networks
 DCE580     (base 16)		Juniper Networks
 				1133 Innovation Way
 				Sunnyvale  CA  94089
+				US
+
+70-EE-86   (hex)		eero inc.
+70EE86     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -146336,6 +146360,18 @@ EC0BC9     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 				Nanjing  Jiangsu  210000
 				CN
 
+64-12-AA   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+6412AA     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+38-B1-B6   (hex)		Shanghai Yuxun Network Technology Co., Ltd.
+38B1B6     (base 16)		Shanghai Yuxun Network Technology Co., Ltd.
+				Room 510, 5F, Building 7, No.200 Tianlin Rd, Xuhui District, Shanghai, CHINA
+				Shanghai    200233
+				CN
+
 74-A5-E3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 74A5E3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -146354,11 +146390,17 @@ A436FE     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-2C-D2-6A   (hex)		Rittal North America, LLC
-2CD26A     (base 16)		Rittal North America, LLC
-				425 N. Martingale Rd.
-				Schaumburg  IL  60193
-				US
+44-22-AA   (hex)		Nokia
+4422AA     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+E0-52-2E   (hex)		EM Microelectronic
+E0522E     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
 
 B4-71-7E   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 B4717E     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
@@ -146366,17 +146408,17 @@ B4717E     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				Hangzhou  Zhejiang  310052
 				CN
 
-64-12-AA   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-6412AA     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
-				CN
+2C-D2-6A   (hex)		Rittal North America, LLC
+2CD26A     (base 16)		Rittal North America, LLC
+				425 N. Martingale Rd.
+				Schaumburg  IL  60193
+				US
 
-38-B1-B6   (hex)		Shanghai Yuxun Network Technology Co., Ltd.
-38B1B6     (base 16)		Shanghai Yuxun Network Technology Co., Ltd.
-				Room 510, 5F, Building 7, No.200 Tianlin Rd, Xuhui District, Shanghai, CHINA
-				Shanghai    200233
-				CN
+20-3F-11   (hex)		eero inc.
+203F11     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -244302,4 +244344,10 @@ B4279B     (base 16)		Beijing Xiaomi Electronics Co.,Ltd
 344086     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
 				Austin  TX  78701
+				US
+
+00-93-A2   (hex)		Maritime Infrastructure Partners
+0093A2     (base 16)		Maritime Infrastructure Partners
+				59 Maple Street
+				Sugar Grove  IL  60554
 				US
