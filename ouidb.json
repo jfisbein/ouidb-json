@@ -187979,6 +187979,17 @@
     }
   },
   {
+    "prefix": "283602",
+    "organization": {
+      "name": "Terasys Ltd",
+      "address": {
+        "line1": "Room 520, 521, G-tower, 755 Taejang-ro",
+        "line2": "Gimpo-si Gyeonggi-do 10090",
+        "countryCode": "KR"
+      }
+    }
+  },
+  {
     "prefix": "283613",
     "organization": {
       "name": "Ieee Registration Authority",
@@ -194817,7 +194828,7 @@
   {
     "prefix": "2CA02F",
     "organization": {
-      "name": "Veroguard Systems Pty Ltd",
+      "name": "Keyek, Incorporated",
       "address": {
         "line1": "PO Box 5003",
         "line2": "Clayton Vic 3168",
@@ -240164,6 +240175,17 @@
     }
   },
   {
+    "prefix": "50EB40",
+    "organization": {
+      "name": "AMD",
+      "address": {
+        "line1": "2485 Augustine Dr.",
+        "line2": "Santa Clara CA 95054",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "50EB71",
     "organization": {
       "name": "Intel Corporate",
@@ -276687,6 +276709,17 @@
         "line1": "7707 South Main Street",
         "line2": "Midvale Utah 84047",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "7095A7",
+    "organization": {
+      "name": "Zhanwang",
+      "address": {
+        "line1": "Citywlin Industrial Park, Lane 56, Boyu Road, Pudong New Area",
+        "line2": "Shanghai Shanghai 201204",
+        "countryCode": "CN"
       }
     }
   },
@@ -317102,7 +317135,7 @@
   {
     "prefix": "90AF59",
     "organization": {
-      "name": "Choice IT Global LLC",
+      "name": "Datalight Optics",
       "address": {
         "line1": "14900 James Rd #200",
         "line2": "Rogers MN 55374",
@@ -394151,6 +394184,17 @@
         "line1": "80 West Tasman Drive",
         "line2": "San Jose CA 94568",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "D0DC38",
+    "organization": {
+      "name": "Nintendo Ltd",
+      "address": {
+        "line1": "11-1 Hokotate-cho Kamitoba, Minami-ku",
+        "line2": "Kyoto Kyoto 601-8501",
+        "countryCode": "JP"
       }
     }
   },

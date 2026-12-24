@@ -94055,12 +94055,6 @@ E096E8     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				Warsaw  Mazowieckie  00-898
 				PL
 
-90-AF-59   (hex)		Choice IT Global LLC
-90AF59     (base 16)		Choice IT Global LLC
-				14900 James Rd #200
-				Rogers  MN  55374
-				US
-
 F0-C8-8B   (hex)		Wyze Labs Inc
 F0C88B     (base 16)		Wyze Labs Inc
 				 22522 29TH DR SE L101
@@ -97653,6 +97647,18 @@ DCE580     (base 16)		Juniper Networks
 70EE86     (base 16)		eero inc.
 				660 3rd Street 
 				San Francisco  CA  94107
+				US
+
+D0-DC-38   (hex)		Nintendo Co.,Ltd
+D0DC38     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
+90-AF-59   (hex)		DataLight Optics
+90AF59     (base 16)		DataLight Optics
+				14900 James Rd #200
+				Rogers  MN  55374
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -206318,12 +206324,6 @@ DCF756     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-2C-A0-2F   (hex)		Veroguard Systems Pty Ltd
-2CA02F     (base 16)		Veroguard Systems Pty Ltd
-				PO Box 5003
-				Clayton  VIC  3168
-				AU
-
 90-C5-4A   (hex)		vivo Mobile Communication Co., Ltd.
 90C54A     (base 16)		vivo Mobile Communication Co., Ltd.
 				#283,BBK Road
@@ -244351,3 +244351,27 @@ B4279B     (base 16)		Beijing Xiaomi Electronics Co.,Ltd
 				59 Maple Street
 				Sugar Grove  IL  60554
 				US
+
+50-EB-40   (hex)		AMD
+50EB40     (base 16)		AMD
+				2485 Augustine Dr.
+				Santa Clara  CA  95054
+				US
+
+2C-A0-2F   (hex)		Keyek, Incorporated
+2CA02F     (base 16)		Keyek, Incorporated
+				PO Box 5003
+				Clayton  VIC  3168
+				AU
+
+28-36-02   (hex)		Terasys Co., Ltd.
+283602     (base 16)		Terasys Co., Ltd.
+				Room 520, 521, G-Tower, 755 Taejang-ro
+				Gimpo-si  Gyeonggi-do  10090
+				KR
+
+70-95-A7   (hex)		Zhanwang
+7095A7     (base 16)		Zhanwang
+				Citywlin Industrial Park, Lane 56, Boyu Road, Pudong New Area
+				Shanghai  Shanghai  201204
+				CN
