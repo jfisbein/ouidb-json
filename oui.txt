@@ -97661,6 +97661,12 @@ D0DC38     (base 16)		Nintendo Co.,Ltd
 				Rogers  MN  55374
 				US
 
+28-23-99   (hex)		Zyxel Communications Corporation
+282399     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -146424,6 +146430,24 @@ B4717E     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 203F11     (base 16)		eero inc.
 				660 3rd Street 
 				San Francisco  CA  94107
+				US
+
+18-63-52   (hex)		Arista Networks
+186352     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
+88-71-70   (hex)		Arista Networks
+887170     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
+74-54-6A   (hex)		IEEE Registration Authority
+74546A     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -195659,6 +195683,12 @@ F8716A     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				Sunnyvale  CA  94089
 				US
 
+54-97-29   (hex)		MOZ-SOURCE,SA
+549729     (base 16)		MOZ-SOURCE,SA
+				Mao Tse Tung  Av.Nr 253Maputo, 1100, Mozambique
+				Maputo    1100
+				MZ
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -244375,3 +244405,21 @@ B4279B     (base 16)		Beijing Xiaomi Electronics Co.,Ltd
 				Citywlin Industrial Park, Lane 56, Boyu Road, Pudong New Area
 				Shanghai  Shanghai  201204
 				CN
+
+A4-C8-92   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+A4C892     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
+				CN
+
+14-1D-51   (hex)		OLANIX Inc.
+141D51     (base 16)		OLANIX Inc.
+				7F, No. 25, Sec. 1, Dunhua S. Rd., Songshan Dist.
+				Taipei    105408
+				TW
+
+BC-28-9B   (hex)		Vehere Technologies
+BC289B     (base 16)		Vehere Technologies
+				1603, PS Srijan Corporate Park, Block GP, Sector V, Salt Lake, Kolkata, West Bengal 700091 
+				Kolkata  West Bengal  700091
+				IN

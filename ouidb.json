@@ -164288,6 +164288,17 @@
     }
   },
   {
+    "prefix": "141D51",
+    "organization": {
+      "name": "Olanix Inc",
+      "address": {
+        "line1": "7f, No. 25, Sec. 1, Dunhua S. Rd., Songshan Dist.",
+        "line2": "Taipei 105408",
+        "countryCode": "TW"
+      }
+    }
+  },
+  {
     "prefix": "141F78",
     "organization": {
       "name": "Samsung Electronics Ltd",
@@ -170115,6 +170126,17 @@
       "address": {
         "line1": "12500 TI Blvd",
         "line2": "Dallas TX 75243",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "186352",
+    "organization": {
+      "name": "Arista Networks",
+      "address": {
+        "line1": "5453 Great America Parkway",
+        "line2": "Santa Clara CA 95054",
         "countryCode": "US"
       }
     }
@@ -187579,6 +187601,17 @@
         "line1": "Jämsänkatu 2",
         "line2": "Helsinki Uusimaa 00520",
         "countryCode": "FI"
+      }
+    }
+  },
+  {
+    "prefix": "282399",
+    "organization": {
+      "name": "Zyxel Communications Corporation",
+      "address": {
+        "line1": "No. 6 Innovation Road Ii, Science Park",
+        "line2": "Hsichu Taiwan 300",
+        "countryCode": "TW"
       }
     }
   },
@@ -243460,6 +243493,17 @@
     }
   },
   {
+    "prefix": "549729",
+    "organization": {
+      "name": "Moz-source, SA",
+      "address": {
+        "line1": "Mao Tse Tung Av.Nr 253maputo, 1100, Mozambique",
+        "line2": "Maputo 1100",
+        "countryCode": "MZ"
+      }
+    }
+  },
+  {
     "prefix": "549963",
     "organization": {
       "name": "Apple",
@@ -280266,6 +280310,17 @@
     }
   },
   {
+    "prefix": "74546A",
+    "organization": {
+      "name": "Ieee Registration Authority",
+      "address": {
+        "line1": "445 Hoes Lane",
+        "line2": "Piscataway NJ 08554",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "74546B",
     "organization": {
       "name": "Hangzhou Zhiyi Communication Ltd",
@@ -306061,6 +306116,17 @@
         "line1": "2 Soi Krungthepkreetar 21",
         "line2": "Sapansoong Bangkok 10250",
         "countryCode": "TH"
+      }
+    }
+  },
+  {
+    "prefix": "887170",
+    "organization": {
+      "name": "Arista Networks",
+      "address": {
+        "line1": "5453 Great America Parkway",
+        "line2": "Santa Clara CA 95054",
+        "countryCode": "US"
       }
     }
   },
@@ -341675,6 +341741,17 @@
     }
   },
   {
+    "prefix": "A4C892",
+    "organization": {
+      "name": "GD Midea Air-conditioning Equipment Ltd",
+      "address": {
+        "line1": "Midea Global Innovation Center, Beijiao Town, Shunde",
+        "line2": "Foshan Guangdong 528311",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "A4C939",
     "organization": {
       "name": "Guangdong Oppo Mobile Telecommunications CORP. Ltd",
@@ -367219,6 +367296,17 @@
       "address": {
         "line1": "30/2, 2nd Floor, R.K. Plaza",
         "line2": "Bangalore Karnataka 560038",
+        "countryCode": "IN"
+      }
+    }
+  },
+  {
+    "prefix": "BC289B",
+    "organization": {
+      "name": "Vehere Technologies",
+      "address": {
+        "line1": "1603, PS Srijan Corporate Park, Block Gp, Sector V, Salt Lake, Kolkata, West Bengal 700091",
+        "line2": "Kolkata West Bengal 700091",
         "countryCode": "IN"
       }
     }
