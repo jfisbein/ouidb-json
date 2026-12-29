@@ -186069,6 +186069,17 @@
     }
   },
   {
+    "prefix": "24D61B",
+    "organization": {
+      "name": "SKG Health Technologies Ltd",
+      "address": {
+        "line1": "23a Floor, Building 3, Zhongke R\u0026d Park, No.009, Gaoxin South 1st Road, High-tech Zone Community, Yuehai Street, Nanshan District, Shenzhen City, Guangdong Province, P.R.China",
+        "line2": "Shenzhen 518000",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "24D660",
     "organization": {
       "name": "Silicon Laboratories",
@@ -202527,6 +202538,17 @@
         "line1": "14-1, Shiba 4-chome",
         "line2": "Minato-ku Tokyo 108-8556",
         "countryCode": "JP"
+      }
+    }
+  },
+  {
+    "prefix": "343898",
+    "organization": {
+      "name": "Silicon Laboratories",
+      "address": {
+        "line1": "400 West Cesar Chavez",
+        "line2": "Austin TX 78701",
+        "countryCode": "US"
       }
     }
   },
@@ -234105,6 +234127,17 @@
     }
   },
   {
+    "prefix": "4CB42F",
+    "organization": {
+      "name": "Espressif Systems (singapore) Pte. Ltd",
+      "address": {
+        "line1": "1 Fusionopolis View#07-02eclipse",
+        "line2": "Singapore 138577",
+        "countryCode": "SG"
+      }
+    }
+  },
+  {
     "prefix": "4CB44A",
     "organization": {
       "name": "Nanowave Technologies Inc",
@@ -250660,6 +250693,17 @@
         "line1": "7/F，TCL Multimedia Building, Tcl International E City, No.1001 Zhongshanyuan Road, Nanshan",
         "line2": "Shenzhen Guangdong 518052",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "5C38D5",
+    "organization": {
+      "name": "Prolabs",
+      "address": {
+        "line1": "15775 Gateway Cir",
+        "line2": "Tustin CA 92780-6470",
+        "countryCode": "US"
       }
     }
   },
@@ -377600,6 +377644,17 @@
     }
   },
   {
+    "prefix": "C45D8A",
+    "organization": {
+      "name": "Espressif Systems (singapore) Pte. Ltd",
+      "address": {
+        "line1": "1 Fusionopolis View#07-02eclipse",
+        "line2": "Singapore 138577",
+        "countryCode": "SG"
+      }
+    }
+  },
+  {
     "prefix": "C45DD8",
     "organization": {
       "name": "Hdmi Forum",
@@ -440287,6 +440342,17 @@
         "line1": "Building 24(floors 1, 3, 4, 5)and 28(floors 1-4)central Science And Technology Park, Shennan Road, Nanshan",
         "line2": "Shenzhen Guangdong 518057",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "F88DA7",
+    "organization": {
+      "name": "Silicon Laboratories",
+      "address": {
+        "line1": "400 West Cesar Chavez",
+        "line2": "Austin TX 78701",
+        "countryCode": "US"
       }
     }
   },
