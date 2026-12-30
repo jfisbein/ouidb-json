@@ -194874,8 +194874,8 @@
     "organization": {
       "name": "Keyek, Incorporated",
       "address": {
-        "line1": "PO Box 5003",
-        "line2": "Clayton Vic 3168",
+        "line1": "390, St. Kilda Road",
+        "line2": "Melbourne Victoria 3004",
         "countryCode": "AU"
       }
     }
@@ -198381,6 +198381,17 @@
         "line1": "137 Euston Road",
         "line2": "London Nw12aa",
         "countryCode": "GB"
+      }
+    }
+  },
+  {
+    "prefix": "3058AD",
+    "organization": {
+      "name": "Kowin Technology Ltd",
+      "address": {
+        "line1": "Room 301, Building 5, No.9 Linxi Road",
+        "line2": "Quzhou City Zhejiang Province 518000",
+        "countryCode": "CN"
       }
     }
   },
@@ -248061,6 +248072,17 @@
     }
   },
   {
+    "prefix": "589B74",
+    "organization": {
+      "name": "Bouffalo Lab Aiot (nanjing) Ltd",
+      "address": {
+        "line1": "5f, Block A, Shared Space, 9 Yunzheng Street, Research And Innovation Park, Jiangbei New District",
+        "line2": "Nanjing Jiangsu 211800",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "589BF7",
     "organization": {
       "name": "Hefei Radio Communication Technology Ltd",
@@ -262912,6 +262934,17 @@
         "line1": "2125-b Madera Road",
         "line2": "Simi Valley CA 93065",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "64BAC8",
+    "organization": {
+      "name": "Southchip Semiconductor Technology (shanghai) Ltd",
+      "address": {
+        "line1": "Room 1601, Building D, Lane 565, Shengxia Road, Pudong New Area, Shanghai, China",
+        "line2": "Shanghai Shanghai 201203",
+        "countryCode": "CN"
       }
     }
   },
@@ -284844,6 +284877,17 @@
       "address": {
         "line1": "12/F., Zte R\u0026d Building, Kejinan Road, Shenzhen, P.R.China",
         "line2": "Shenzhen Guangdong 518057",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "78281F",
+    "organization": {
+      "name": "Zhejiang Vming Semiconductor Ltd",
+      "address": {
+        "line1": "Block B, Yihui Center, Xixingsubdistrict",
+        "line2": "Hangzhou Zhejiang 310051",
         "countryCode": "CN"
       }
     }
@@ -307370,6 +307414,17 @@
         "line1": "No.5 Dongxin Road",
         "line2": "Wuhan Hubei 430074",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "88B32C",
+    "organization": {
+      "name": "Panasonic Industrial Devices Slovakia s.r.o",
+      "address": {
+        "line1": "Oravicka 616",
+        "line2": "Trstena 02801",
+        "countryCode": "SK"
       }
     }
   },
@@ -446601,6 +446656,17 @@
         "line1": "No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.",
         "line2": "Chongqing China 401120",
         "countryCode": "CN"
+      }
+    }
+  },
+  {
+    "prefix": "FCD271",
+    "organization": {
+      "name": "Viettel Manufacturing Corporation - One Member Limited Liability Company",
+      "address": {
+        "line1": "Truong An Hamlet, An Khanh Commune",
+        "line2": "Ha Noi City 10000",
+        "countryCode": "VN"
       }
     }
   },
