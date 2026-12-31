@@ -174486,6 +174486,17 @@
     }
   },
   {
+    "prefix": "1C4CE9",
+    "organization": {
+      "name": "Meshflow",
+      "address": {
+        "line1": "Begijnenstraat 193",
+        "line2": "Sint-niklaas 9100",
+        "countryCode": "BE"
+      }
+    }
+  },
+  {
     "prefix": "1C4D66",
     "organization": {
       "name": "Amazon Technologies Inc",
@@ -177701,6 +177712,17 @@
         "line1": "pr.4806, d.6",
         "line2": "Zelenograd Moscow 124466",
         "countryCode": "RU"
+      }
+    }
+  },
+  {
+    "prefix": "200783",
+    "organization": {
+      "name": "Tozed Kangwei Tech Ltd",
+      "address": {
+        "line1": "Room 1301, NO. 37 Jinlong, Nansha Street, Xiangjiang Financial Business Center, Nansha District",
+        "line2": "Guangzhou Guangdong 511458",
+        "countryCode": "CN"
       }
     }
   },
@@ -277296,6 +277318,17 @@
     }
   },
   {
+    "prefix": "70AE7A",
+    "organization": {
+      "name": "Sichuan Zeronestor Storage Technology Ltd",
+      "address": {
+        "line1": "No.103-508, 1st Floor, Unit 2, Building 1, No. 539, Jincheng Avenue, High-techzone, Chengdu, China (sichuan) Pilot Free Tradezone (self-numbered)",
+        "line2": "Chengdu Sichuan 610041",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "70AED5",
     "organization": {
       "name": "Apple",
@@ -279008,6 +279041,17 @@
         "line1": "80 West Tasman Drive",
         "line2": "San Jose CA 94568",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "741202",
+    "organization": {
+      "name": "Shenzhen Worldelite Electronics Ltd",
+      "address": {
+        "line1": "Office 5 F, Xiang Yu Industrial Park, Longsheng Road, Longgang Dist",
+        "line2": "Shenzhen Guangdong 518000",
+        "countryCode": "CN"
       }
     }
   },
@@ -372214,6 +372258,17 @@
     }
   },
   {
+    "prefix": "C03119",
+    "organization": {
+      "name": "Shenzhen Imaginevision Technology Limited",
+      "address": {
+        "line1": "Room 2201, Building 3, Shenzhen International Innovation Valley, Dashi 1st Road, Nanshan District",
+        "line2": "Shenzhen Guangdong 518055",
+        "countryCode": "CN"
+      }
+    }
+  },
+  {
     "prefix": "C0335E",
     "organization": {
       "name": "Microsoft",
@@ -397609,6 +397664,17 @@
     }
   },
   {
+    "prefix": "D48562",
+    "organization": {
+      "name": "Vantiva USA LLC",
+      "address": {
+        "line1": "4855 Peachtree Industrial Blvd, Suite 200",
+        "line2": "Norcross GA 30902",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "D48564",
     "organization": {
       "name": "Hewlett Packard",
@@ -408229,6 +408295,17 @@
         "line1": "6280 America Center Dr",
         "line2": "San Jose CA 95002",
         "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "DCBA1A",
+    "organization": {
+      "name": "Zhejiang Chint Instrument \u0026 Meter Ltd",
+      "address": {
+        "line1": "Chint Measurement Industrial Park, No. 1 Liangce Road",
+        "line2": "Yueqing City, Wenzhou Zhejiang Province 325603",
+        "countryCode": "CN"
       }
     }
   },
