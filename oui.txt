@@ -97703,6 +97703,24 @@ D0DC38     (base 16)		Nintendo Co.,Ltd
 				Chengdu  Sichuan  610041
 				CN
 
+B0-2B-A5   (hex)		Energy Quotient
+B02BA5     (base 16)		Energy Quotient
+				266 Lunalilo Home Rd, Suite B
+				Honolulu  HI  96825
+				US
+
+94-1B-62   (hex)		Qingdao Haier Technology Co.Ltd
+941B62     (base 16)		Qingdao Haier Technology Co.Ltd
+				Building C01,Haier Information Park,No.1 Haier Road
+				Qingdao    266101
+				CN
+
+D4-92-B3   (hex)		Lumi United Technology Co., Ltd
+D492B3     (base 16)		Lumi United Technology Co., Ltd
+				
+				    
+				
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -146508,6 +146526,18 @@ C45D8A     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 74546A     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
+				US
+
+A0-BD-AC   (hex)		Bubbl-Tek LLC
+A0BDAC     (base 16)		Bubbl-Tek LLC
+				100 Wilburn Rd | Suite 100
+				Sun Prairie  WI  53590
+				US
+
+70-9C-E6   (hex)		Exolambda
+709CE6     (base 16)		Exolambda
+				850 N Dorothy Dr. Ste 504
+				Richardson  TX  75081
 				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -244537,3 +244567,21 @@ D48562     (base 16)		Vantiva USA LLC
 				4855 Peachtree Industrial Blvd, Suite 200
 				Norcross  GA  30902
 				US
+
+D4-12-02   (hex)		EKINOPS SAS
+D41202     (base 16)		EKINOPS SAS
+				3, Rue Blaise Pascal
+				LANNION  FRANCE  22300
+				FR
+
+88-6E-F4   (hex)		AplusRF Co.,Ltd
+886EF4     (base 16)		AplusRF Co.,Ltd
+				#504 LI Center, Hogupo-ro 50, Namdong-Gu
+				Incheon    21688
+				KR
+
+4C-28-4C   (hex)		Wistron Infocomm(Vietnam) CO,LTD
+4C284C     (base 16)		Wistron Infocomm(Vietnam) CO,LTD
+				Lots CN09 and CN10, Dong Van III Supporting Industrial Zone phase II, Tien Son Ward, Duy Ha Ward
+				Ninh Binh Province    430000
+				VN

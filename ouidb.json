@@ -231608,6 +231608,17 @@
     }
   },
   {
+    "prefix": "4C284C",
+    "organization": {
+      "name": "Wistron Infocomm(vietnam) Ltd",
+      "address": {
+        "line1": "Lots Cn09 And Cn10, Dong Van Iii Supporting Industrial Zone Phase Ii, Tien Son Ward, Duy Ha Ward",
+        "line2": "Ninh Binh Province 430000",
+        "countryCode": "VN"
+      }
+    }
+  },
+  {
     "prefix": "4C2B3B",
     "organization": {
       "name": "Huawei Device Ltd",
@@ -277021,6 +277032,17 @@
     }
   },
   {
+    "prefix": "709CE6",
+    "organization": {
+      "name": "Exolambda",
+      "address": {
+        "line1": "850 N Dorothy Dr. Ste 504",
+        "line2": "Richardson TX 75081",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "709E29",
     "organization": {
       "name": "Sony Interactive Entertainment Inc",
@@ -306187,6 +306209,17 @@
     }
   },
   {
+    "prefix": "886EF4",
+    "organization": {
+      "name": "Aplusrf Ltd",
+      "address": {
+        "line1": "#504 LI Center, Hogupo-ro 50, Namdong-gu",
+        "line2": "Incheon 21688",
+        "countryCode": "KR"
+      }
+    }
+  },
+  {
     "prefix": "886F29",
     "organization": {
       "name": "Pocketbook International SA",
@@ -319472,6 +319505,17 @@
         "line1": "Kabelgatan 2T",
         "line2": "Kungsbacka 43437",
         "countryCode": "SE"
+      }
+    }
+  },
+  {
+    "prefix": "941B62",
+    "organization": {
+      "name": "Qingdao Haier Technology Co.Ltd",
+      "address": {
+        "line1": "Building C01, Haier Information Park, No.1 Haier Road",
+        "line2": "Qingdao 266101",
+        "countryCode": "CN"
       }
     }
   },
@@ -336853,6 +336897,17 @@
     }
   },
   {
+    "prefix": "A0BDAC",
+    "organization": {
+      "name": "Bubbl-tek LLC",
+      "address": {
+        "line1": "100 Wilburn Rd | Suite 100",
+        "line2": "Sun Prairie WI 53590",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
     "prefix": "A0BDCD",
     "organization": {
       "name": "SKY UK Limited",
@@ -353221,6 +353276,17 @@
       "address": {
         "line1": "80 West Tasman Drive",
         "line2": "San Jose CA 94568",
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "prefix": "B02BA5",
+    "organization": {
+      "name": "Energy Quotient",
+      "address": {
+        "line1": "266 Lunalilo Home Rd, Suite B",
+        "line2": "Honolulu HI 96825",
         "countryCode": "US"
       }
     }
@@ -395321,6 +395387,17 @@
     }
   },
   {
+    "prefix": "D41202",
+    "organization": {
+      "name": "Ekinops SAS",
+      "address": {
+        "line1": "3, Rue Blaise Pascal",
+        "line2": "Lannion France 22300",
+        "countryCode": "FR"
+      }
+    }
+  },
+  {
     "prefix": "D41243",
     "organization": {
       "name": "Ampak Technology Inc",
@@ -397947,6 +398024,13 @@
         "line2": "Edegem - Belgium B-2650",
         "countryCode": "BE"
       }
+    }
+  },
+  {
+    "prefix": "D492B3",
+    "organization": {
+      "name": "Lumi United Technology Ltd",
+      "address": {}
     }
   },
   {
